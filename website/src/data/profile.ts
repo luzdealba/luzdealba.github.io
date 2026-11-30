@@ -18,7 +18,7 @@ export const profile = {
 export const stats = [
 	{ value: '500+', label: 'schools kept online' },
 	{ value: '80+', label: 'courses & certificates' },
-	{ value: '20+', label: 'years shipping' },
+	{ value: '15+', label: 'years shipping' },
 	{ value: '3x', label: 'CTO leading teams' },
 ];
 
