@@ -37,12 +37,21 @@ export type Project = {
 
 export const projects: Project[] = [
 	{
+		name: 'Daybook',
+		role: 'Creator & Maintainer',
+		category: 'Ventures & Leadership',
+		outcome:
+			'Agent loops run in the dark, and a stalled loop looks just like a slow one. Daybook watches 7 harnesses, flags dead processes as blocked, and tracks cron activity beside project repos and workstation tooling.',
+		tech: ['Astro', 'TypeScript', 'React SSR', 'Tailwind CSS', 'Python'],
+		year: '2026',
+	},
+	{
 		name: 'Harnix',
 		role: 'Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
 			'Repos are messy, and AI agents waste whole sessions rediscovering that. Harnix checks what a codebase is missing and tells you what to fix first.',
-		tech: ['TypeScript', 'Node.js', 'Zod', 'Vitest', 'GitHub Actions'],
+		tech: ['TypeScript', 'Node.js', 'pnpm', 'Zod', 'Vitest', 'GitHub Actions', 'context engineering'],
 		url: 'https://github.com/anakotai/harnix',
 		linkLabel: 'github.com/anakotai/harnix',
 		featured: true,
@@ -53,8 +62,8 @@ export const projects: Project[] = [
 		role: 'Co-Founder',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Thai companies selling to the EU lose contracts to compliance stuff. We automated boring parts, and won the Thai Board of Investment endorsement.',
-		tech: ['Harness engineering', 'TypeScript', 'Node.js'],
+			'Thai companies selling to the EU lose contracts to compliance stuff. We automated boring parts, and won the Thai Board of Investment endorsement. I\'ve since exited the operating role; the company continues under my cofounder.',
+		tech: ['Astro', 'GitHub Projects', 'Harness engineering', 'TypeScript', 'Node.js'],
 		url: 'https://demo.anakotai.com/',
 		linkLabel: 'demo.anakotai.com',
 		featured: true,
@@ -62,11 +71,11 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'EdTech Connect',
-		role: 'CTO',
+		role: 'Fractional CTO',
 		category: 'Ventures & Leadership',
 		outcome:
 			'Owned the whole thing technically, database to deployment. Grew it to ~2k people, ~300 of them paying vendors, and an investment round.',
-		tech: ['Vue.js', 'Vuetify', 'Algolia', 'Python', 'Django + DRF', 'MySQL', 'Azure', 'AWS', 'CrewAI'],
+		tech: ['Vue.js', 'Vuetify', 'Stripe', 'Algolia', 'Google Maps', 'Python', 'Django + DRF', 'MySQL', 'Azure', 'AWS', 'CrewAI', 'Wappalyzer'],
 		url: 'https://edtechconnect.com/',
 		linkLabel: 'edtechconnect.com',
 		featured: true,
@@ -74,11 +83,11 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'Dalo · Aksarapak',
-		role: 'CTO / Owner',
+		role: 'Owner / CTO',
 		category: 'Ventures & Leadership',
 		outcome:
 			'Language learners kept getting stuck with apps that need a connection. Ours works offline, and a few hundred people have learned thousands of words with it.',
-		tech: ['Flutter', 'Dart', 'Azure', 'TypeScript', 'Node.js', 'Astro', 'Playwright', 'LLMs'],
+		tech: ['Flutter', 'Dart', 'Azure', 'TypeScript', 'Node.js', 'SQLite', 'Firestore', 'Firebase Auth', 'Astro', 'GitHub Actions', 'Playwright', 'LLMs'],
 		url: 'https://dalo.app/',
 		linkLabel: 'dalo.app',
 		featured: true,
@@ -86,7 +95,7 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'Schooly.co.il',
-		role: 'DevOps',
+		role: 'DevOps Engineer',
 		category: 'Ventures & Leadership',
 		outcome: 'Kept 500+ schools online with auto-scaling and high availability. It was a one-person ops job.',
 		tech: ['Rancher', 'Kubernetes', 'Docker', 'AWS', 'Nginx'],
@@ -100,7 +109,7 @@ export const projects: Project[] = [
 		role: 'Author',
 		category: 'Technical Writing',
 		outcome: 'Wrote deep-dive engineering articles and books that developers still come back to.',
-		tech: ['Docker', 'DevOps', 'Cloud computing', 'Deep work'],
+		tech: ['Docker', 'DevOps', 'Cloud computing', 'Deep work', 'Atom', 'data serialization'],
 		url: 'https://www.sitepoint.com/author/luzdealba/',
 		linkLabel: 'sitepoint.com/author/luzdealba',
 		links: [
@@ -113,23 +122,25 @@ export const projects: Project[] = [
 		name: 'Organisation Development Tools Institute',
 		role: 'Lead Developer',
 		category: 'Ventures & Leadership',
-		outcome: 'Implemented the tutoring and evaluation platform for the Irish think tank.',
-		tech: ['Django', 'PostgreSQL', 'Allauth'],
+		outcome: 'Built a paying-customer multilingual evaluation SaaS with Stripe and pandas for the Irish think tank.',
+		tech: ['Django', 'PostgreSQL', 'Allauth', 'Stripe', 'pandas'],
 	},
 	{
 		name: 'ActionPlanNow',
 		role: 'Lead Developer',
 		category: 'Ventures & Leadership',
-		outcome: 'Built the task-assignment platform for a legal company in Texas.',
-		tech: ['Django', 'PostgreSQL', 'Allauth'],
+		outcome: 'Built a paying-customer task-assignment SaaS with Twilio and AWS S3 for a Texas company.',
+		tech: ['Django', 'PostgreSQL', 'Allauth', 'Twilio'],
 	},
 	{
 		name: '7 Espejos',
 		role: 'Director & Founder (sold)',
 		category: 'Ventures & Leadership',
-		outcome: 'Founded and sold an Argentine software, web development, hosting, and Linux support company.',
+		outcome:
+			'Founded and sold an Argentine software, web development, hosting, and Linux support company. Government agencies were clients; the team was four.',
 		tech: ['Linux', 'Hosting'],
 		url: 'http://7espejos.com',
+		year: '2008–2014',
 	},
 	{
 		name: 'Sanke Solutions',
@@ -141,9 +152,10 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'IRIS on MIRROR',
-		role: 'Lead Developer',
+		role: 'Co-Owner & Tech Lead',
 		category: 'Ventures & Leadership',
-		outcome: 'Delivered web, multimedia, and IT security work for an Argentine company.',
+		outcome:
+			'Led web development and IT security for an Argentine firm, with international orgs (Greenpeace) and financial companies among its clients.',
 		tech: ['Web', 'Security'],
 	},
 	{
@@ -151,10 +163,10 @@ export const projects: Project[] = [
 		role: 'Researcher (NDA)',
 		category: 'Software Development',
 		outcome: 'Designed, parameterized, and backtested trading algorithms.',
-		tech: ['Python', 'pandas', 'NumPy', 'Matplotlib'],
+		tech: ['Python', 'pandas', 'NumPy', 'Matplotlib', 'data modelling', 'statistical analysis'],
 	},
 	{
-		name: 'Affiliate Marketing Back-End',
+		name: 'Affiliate Marketing System Backend',
 		role: 'Designer & Implementer',
 		category: 'Software Development',
 		outcome: 'Designed and built the back end that runs an ad network\'s campaigns, replacing a pile of manual steps.',
@@ -163,7 +175,7 @@ export const projects: Project[] = [
 		linkLabel: 'DB schema',
 	},
 	{
-		name: 'Telam SE Correspondence DB',
+		name: 'Télam Correspondence DB',
 		role: 'Developer',
 		category: 'Software Development',
 		outcome:
@@ -237,6 +249,7 @@ export const homeProjects: Project[] = [
 ];
 
 const projectOrder = [
+	'Daybook',
 	'Harnix',
 	'Anakot.AI',
 	'EdTech Connect',
@@ -247,13 +260,13 @@ const projectOrder = [
 	'DigitalOcean',
 	'Algorithmic Trading R&D',
 	'BUSCADOR-PROP.com.ar',
-	'Affiliate Marketing Back-End',
+	'Affiliate Marketing System Backend',
 	'7 Espejos',
 	'Sanke Solutions',
 	'Organisation Development Tools Institute',
 	'ActionPlanNow',
 	'IRIS on MIRROR',
-	'Telam SE Correspondence DB',
+	'Télam Correspondence DB',
 	'Greenpeace Argentina',
 	'The Waston Saving Co. S.A.',
 ];
@@ -287,14 +300,18 @@ export const certGroups: CertGroup[] = [
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.9xndo7jyuyge',
 		items: [
+			{ name: 'Apply AI at Work', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/44285fef-e136-4766-8628-e85a531c63b4' },
+			{ name: 'Build with AI · OpenAI API', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/e75e79f4-dd60-4fe5-b343-1f637729df30#acc.b2jrkgnJ' },
+			{ name: 'AI Leadership', provider: 'OpenAI' },
+			{ name: 'AI capabilities and limitations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/opqee59tg4ss' },
+			{ name: 'Introduction to Subagents', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/pfasztqxqrgq' },
 			{ name: 'Evaluating AI Agents', provider: 'Arize AI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/a16e90eb-b395-41c3-b07c-b71ecc99051f' },
 			{ name: 'MCP: Build Rich-Context AI Apps', provider: 'Anthropic · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/8ef2f7c4-9d4f-4509-907b-ddbc507686df' },
-			{ name: 'Model Context Protocol: Advanced Topics', provider: 'Anthropic Academy', url: 'https://anthropic.skilljar.com/model-context-protocol-advanced-topics' },
+			{ name: 'Model Context Protocol: Advanced Topics', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/wvkacnsfzbef' },
 			{ name: 'Building toward Computer Use', provider: 'Anthropic · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/0855c184-5738-48ba-8499-72ad890cfa33' },
 			{ name: 'Reasoning with o1', provider: 'OpenAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/8d61a762-37c8-4f88-9bd5-9443f653e5b3' },
-			{ name: 'Multi AI Agent Systems with crewAI', provider: 'CrewAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/b926d93e-b025-40d9-9356-383329fe6252' },
+			{ name: 'Multi AI Agent Systems', provider: 'CrewAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/b926d93e-b025-40d9-9356-383329fe6252' },
 			{ name: 'AI Fluency: Framework & Foundations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/q759i3snuhco' },
-			{ name: 'Agents and Workflows', provider: 'OpenAI Academy', url: 'https://academy.openai.com/home/certificate/u6gg6vwfps' },
 			{ name: 'ACP: Agent Communication Protocol', provider: 'IBM Research BeeAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/f3d14f0a-ef6c-4261-ae41-d0dd7a7e3b53' },
 			{ name: 'Building AI Browser Agents', provider: 'AGI Inc. · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/638689bb-a6b6-4070-b8bf-b5a94442e044' },
 		],
@@ -313,11 +330,11 @@ export const certGroups: CertGroup[] = [
 			},
 			{ name: 'Learning from Data', provider: 'California Institute of Technology', url: 'https://verify.edx.org/cert/8a498f4c3dc74aff9cf03498a47c21f0' },
 			{ name: 'Data Analysis and Statistical Inference', provider: 'Duke University', url: 'https://coursera.org/verify/4PNFN9682C' },
-			{ name: 'Intro to Statistics', provider: 'UC Berkeley', url: 'https://verify.edx.org/cert/f875e4077df64715ba5a5f4309dddeb1' },
+			{ name: 'Statistics: Descriptive, Probability, Inference', provider: 'UC Berkeley', url: 'https://verify.edx.org/cert/f875e4077df64715ba5a5f4309dddeb1' },
 			{ name: 'An Intro to Interactive Programming in Python', provider: 'Rice University', url: 'https://coursera.org/verify/P6A3YSGBD9' },
-			{ name: 'In-Memory Data Management', provider: 'Hasso Plattner Institut', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHX05za1puMjRkTGM/view?usp=sharing' },
-			{ name: 'Linear and Discrete Optimization', provider: 'EPFL', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHSXg4RVJMTnR1dEk/view?usp=sharing' },
-			{ name: 'Linear Algebra through CS Applications', provider: 'Brown University', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHRVBYdGU4b1BsaFE/view?usp=sharing' },
+			{ name: 'In-Memory Data Management', provider: 'Hasso Plattner Institut', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHX05za1puMjRkTGM/view?usp=sharing&resourcekey=0-zfixrn4IMPMDNSv2w5gaKQ' },
+			{ name: 'Linear and Discrete Optimization', provider: 'EPFL', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHSXg4RVJMTnR1dEk/view?usp=sharing&resourcekey=0-vTYhem8Lk9PCB5xcedkkYw' },
+			{ name: 'Linear Algebra through CS Applications', provider: 'Brown University', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHRVBYdGU4b1BsaFE/view?usp=sharing&resourcekey=0-5WUeByqN5s-JK1ihAvBESw' },
 		],
 	},
 	{
@@ -333,16 +350,16 @@ export const certGroups: CertGroup[] = [
 				name: 'Economics of Money and Banking, Pt. I & Pt. II',
 				provider: 'Barnard College, Columbia',
 				runs: [
-					{ text: 'Economics of Money and Banking, Pt. I', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHWnFrUUxSaDBZdjg/view?usp=sharing' },
+					{ text: 'Economics of Money and Banking, Pt. I', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHWnFrUUxSaDBZdjg/view?usp=sharing&resourcekey=0-6skbo62N8X9YZguLFCG37g' },
 					{ text: ' & ' },
-					{ text: 'Pt. II', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHNEJFQW5jVy0tVVk/view?usp=sharing' },
+					{ text: 'Pt. II', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHNEJFQW5jVy0tVVk/view?usp=sharing&resourcekey=0-xydyUTPL7LRPcsF_TrVhjg' },
 				],
 			},
 			{ name: 'Financing and Investing in Infrastructure', provider: 'Università Bocconi', url: 'https://coursera.org/verify/KQ7EYBMPD8' },
 			{ name: 'Model Thinking', provider: 'University of Michigan', url: 'https://coursera.org/verify/ZGY37DJPXR' },
 			{ name: 'Business and Impact Planning for Social Enterprises', provider: 'MIT' },
 			{ name: 'Inspiring Leadership through Emotional Intelligence', provider: 'CWRU', url: 'https://coursera.org/verify/ZWPYQPCFZ4' },
-			{ name: 'The DO School Start-Up Lab', provider: 'The DO School', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHR1h6OEloU04tSWs/view?usp=sharing' },
+			{ name: 'The DO School Start-Up Lab', provider: 'The DO School', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHR1h6OEloU04tSWs/view?usp=sharing&resourcekey=0-QRMK-tmUFL0HaE8J-69xTw' },
 		],
 	},
 ];
@@ -376,9 +393,9 @@ export const publications: Publication[] = [
 	{
 		title: 'Building a Customer Service Chatbot with GPT-3: A Step-by-Step Guide',
 		url: 'https://www.sitepoint.com/premium/books/building-a-customer-service-chatbot-with-gpt-3-a-step-by-step-guide/',
-		date: 'Dec 2022',
+		date: 'Dec 1, 2022',
 		year: '2022',
-		sort: 20221200,
+		sort: 20221201,
 		venue: 'SitePoint',
 		kind: 'Tutorial',
 		topic: 'AI/ML',
@@ -386,9 +403,9 @@ export const publications: Publication[] = [
 	{
 		title: 'Building and Analyzing Recommender Systems with the Surprise Library',
 		url: 'https://www.sitepoint.com/premium/books/building-and-analyzing-recommender-systems-with-the-surprise-library/',
-		date: 'Dec 2022',
+		date: 'Dec 20, 2022',
 		year: '2022',
-		sort: 20221200,
+		sort: 20221220,
 		venue: 'SitePoint',
 		kind: 'Tutorial',
 		topic: 'AI/ML',
