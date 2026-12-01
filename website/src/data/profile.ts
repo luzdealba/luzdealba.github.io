@@ -14,7 +14,7 @@ export const VIDEO_ID = 't4O3pI8V49w';
 
 export const profile = {
 	name: 'Emiliano Bazaes',
-	role: 'Software Engineer · AI Loops · QA',
+	role: 'Senior Software Engineer · AI Loops · QA',
 	tagline: 'I stress-test agentic loops with evals and harness engineering.',
 	email: 'luzdealba@gmail.com',
 	whatsapp: 'https://wa.me/66902136742',
