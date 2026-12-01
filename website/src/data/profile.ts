@@ -145,7 +145,7 @@ export const projects: Project[] = [
 		role: 'Owner / CTO',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Language learners in Southeast Asia had sub-par apps, if any. We built one that keeps working offline, and a few hundred people have learned thousands of words on it. A team of six, a move from Firestore to SQLite and Azure Blob storage behind a single merged Functions API, checksum-verified lesson packs, and a webhook that honours GDPR deletion requests. No product-market fit: it is free.',
+			'Language learners in Southeast Asia had subpar apps, if any. We built one that keeps working offline, and a few hundred people have learned thousands of words on it. A team of six, a move from Firestore to SQLite and Azure Blob storage behind a single merged Functions API, checksum-verified lesson packs, and a webhook that honours GDPR deletion requests. No product-market fit: it is free.',
 		tech: ['Flutter', 'Dart', 'Azure', 'TypeScript', 'Node.js', 'SQLite', 'Firestore', 'Firebase Auth', 'Astro', 'GitHub Actions', 'Playwright', 'LLMs'],
 		url: 'https://dalo.app/',
 		linkLabel: 'dalo.app',
