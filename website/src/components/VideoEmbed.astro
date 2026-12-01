@@ -6,7 +6,7 @@ interface Props {
 	poster?: string;
 }
 
-const { id, title = 'Intro video', label = 'Watch the 90-second intro' } = Astro.props;
+const { id, title = 'Intro video', label = 'Watch the two-minute intro' } = Astro.props;
 const maxres = Astro.props.poster ?? `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
 const fallback = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 ---

@@ -2,7 +2,7 @@
 import Header from '../components/site/Header.astro';
 import Footer from '../components/site/Footer.astro';
 import '../styles/site.css';
-import { publicationTopics, publications, publicationsByDate } from '../data/profile.ts';
+import { publicationTopics, publications, publicationsByDate, PUBLICATIONS_DOC_URL } from '../data/profile.ts';
 
 const counts = Object.fromEntries(
 	publicationTopics.map((topic) => [topic, publications.filter((p) => p.topic === topic).length]),
@@ -38,6 +38,9 @@ const counts = Object.fromEntries(
 						</span>
 					))}
 				</div>
+				<a class="btn doc-link" href={PUBLICATIONS_DOC_URL} target="_blank" rel="noopener">
+					All of the pieces ({publications.length}) ↗
+				</a>
 			</header>
 
 			<div class="filters no-print" role="group" aria-label="Filter publications">
@@ -58,7 +61,6 @@ const counts = Object.fromEntries(
 							<a href={p.url} target="_blank" rel="noopener">{p.title}</a>
 						</h3>
 						<p class="meta">{p.kind} · {p.venue}</p>
-						<p class="date">{p.date}</p>
 						<a class="card-link" href={p.url} target="_blank" rel="noopener">Read ↗</a>
 					</article>
 				))}
@@ -103,6 +105,10 @@ const counts = Object.fromEntries(
 	.page-head {
 		max-width: 52rem;
 		margin-bottom: 2rem;
+	}
+
+	.doc-link {
+		margin-top: 1.5rem;
 	}
 
 	h1,
@@ -224,8 +230,7 @@ const counts = Object.fromEntries(
 		margin-bottom: 0.35rem;
 	}
 
-	.meta,
-	.date {
+	.meta {
 		color: var(--muted);
 		font-size: 0.85rem;
 		margin: 0;

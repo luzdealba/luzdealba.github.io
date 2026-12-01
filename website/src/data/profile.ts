@@ -1,6 +1,15 @@
 export const RESUME_PDF_URL =
 	'https://docs.google.com/document/d/1L_7An3Fu_9-PUQZF-k5HJGZqDmK8HiA86VOLCsSp7bU/export?format=pdf';
 
+export const PROJECTS_DOC_URL =
+	'https://docs.google.com/document/d/1RMQwA8YTadTe7DuLFe25bnoeI7xeigs_h2gHQKlmHyQ/edit';
+
+export const PUBLICATIONS_DOC_URL =
+	'https://docs.google.com/document/d/1US4yO85ER5_zoy3yLMBhDIy8XTP2Ay8uSH7WSWI5wpE/edit';
+
+export const CERTIFICATIONS_DOC_URL =
+	'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit';
+
 export const VIDEO_ID = 't4O3pI8V49w';
 
 export const profile = {
@@ -13,13 +22,57 @@ export const profile = {
 	github: 'https://github.com/luzdealba',
 	instagram: 'https://instagram.com/emilianche',
 	photo: '/emiliano.webp',
+	availability: 'Open to remote work · 15 years remote, across US and EU hours',
+	location: 'Chiang Mai, Thailand (UTC+7)',
 };
+
+export const languages = [
+	{ name: 'Spanish', level: 'native' },
+	{ name: 'English', level: 'full professional' },
+	{ name: 'Portuguese', level: 'full professional' },
+	{ name: 'Bulgarian, Serbian, Thai', level: 'working' },
+];
 
 export const stats = [
 	{ value: '500+', label: 'schools kept online' },
 	{ value: '80+', label: 'courses & certificates' },
 	{ value: '15+', label: 'years shipping' },
 	{ value: '3x', label: 'CTO leading teams' },
+];
+
+export const practices = [
+	{
+		title: 'Evals before opinions',
+		body: 'I once spent weeks fine-tuning a model for a moderate gain, then watched a minor version bump erase it with two examples in the prompt. So model choices get measured now: paired A/B runs, LLM-as-a-judge rubrics, and a held-out set that stays boring on purpose.',
+	},
+	{
+		title: 'A second family of models',
+		body: 'Plans and diffs go to a different vendor than the one that wrote them. Disagreement is the signal I want; my own judgement breaks the tie.',
+	},
+	{
+		title: 'Tests that outlive the demo',
+		body: 'Property-based tests for the pure logic, Playwright for the flows a user actually walks, deterministic fixtures for anything an agent will re-run. A flaky test is a bug in the test.',
+	},
+	{
+		title: 'Harnesses that say no',
+		body: 'The agents I run work inside guidance files that reward "I don\'t know", demand sources, and invite pushback on my own reasoning. When that guidance drifts, structural checks catch it before the drift spreads.',
+	},
+];
+
+export const practiceStack = [
+	'Evals',
+	'A/B testing',
+	'LLM-as-a-judge',
+	'Property-based testing',
+	'Playwright',
+	'CodeRabbit',
+	'Greptile',
+	'RAG',
+	'Embeddings',
+	'Fine-tuning',
+	'Fireworks AI',
+	'Azure AI Foundry',
+	'OpenRouter',
 ];
 
 export type Project = {
@@ -31,6 +84,8 @@ export type Project = {
 	url?: string;
 	linkLabel?: string;
 	links?: { label: string; url: string }[];
+	/** From the CV; omitted when the CV has none. */
+	location?: string;
 	featured?: boolean;
 	year?: string;
 };
@@ -41,8 +96,8 @@ export const projects: Project[] = [
 		role: 'Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Agent loops run in the dark, and a stalled loop looks just like a slow one. Daybook watches 7 harnesses, flags dead processes as blocked, and tracks cron activity beside project repos and workstation tooling.',
-		tech: ['Astro', 'TypeScript', 'React SSR', 'Tailwind CSS', 'Python'],
+			'Watching an agent run is like watching someone think out loud, and nothing tells you whether it is stuck or slow. Daybook sits beside 7 harnesses through shell hooks and plugins, flags dead processes as blocked, and keeps cron activity next to the projects and workstation tooling it belongs to. It ships with 18 ADRs and deterministic fixtures.',
+		tech: ['Rust', 'Astro', 'TypeScript', 'React SSR', 'Tailwind CSS', 'Python', 'agent harness integrations'],
 		year: '2026',
 	},
 	{
@@ -50,10 +105,12 @@ export const projects: Project[] = [
 		role: 'Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Repos are messy, and AI agents waste whole sessions rediscovering that. Harnix checks what a codebase is missing and tells you what to fix first.',
+			'Repos are messy, and agents burn a whole session rediscovering stuff. Harnix runs 13 weighted checks across 6 categories, scores what a codebase is missing, and ranks gaps before the agent starts guessing. It works offline with zero-telemetry, and reports in markdown, HTML, and versioned JSON so agents and humans act on the same numbers.',
 		tech: ['TypeScript', 'Node.js', 'pnpm', 'Zod', 'Vitest', 'GitHub Actions', 'context engineering'],
-		url: 'https://github.com/anakotai/harnix',
-		linkLabel: 'github.com/anakotai/harnix',
+		links: [
+			{ label: 'github.com/anakotai/harnix', url: 'https://github.com/anakotai/harnix' },
+			{ label: 'docs.harnix.dev', url: 'https://docs.harnix.dev' },
+		],
 		featured: true,
 		year: '2026',
 	},
@@ -62,10 +119,11 @@ export const projects: Project[] = [
 		role: 'Co-Founder',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Thai companies selling to the EU lose contracts to compliance stuff. We automated boring parts, and won the Thai Board of Investment endorsement. I\'ve since exited the operating role; the company continues under my cofounder.',
+			'Thai manufacturers selling into the EU were losing contracts to paperwork they could not read. We automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labour rules, priced it in three tiers from $400 to $2,000+ a month, and earned the Thai Board of Investment endorsement. I have since left the operating role, and I kept the software, open-sourced it, and still maintain it.',
 		tech: ['Astro', 'GitHub Projects', 'Harness engineering', 'TypeScript', 'Node.js'],
 		url: 'https://demo.anakotai.com/',
 		linkLabel: 'demo.anakotai.com',
+		location: 'Chiang Mai, Thailand',
 		featured: true,
 		year: '2025',
 	},
@@ -74,10 +132,11 @@ export const projects: Project[] = [
 		role: 'Fractional CTO',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Owned the whole thing technically, database to deployment. Grew it to ~2k people, ~300 of them paying vendors, and an investment round.',
-		tech: ['Vue.js', 'Vuetify', 'Stripe', 'Algolia', 'Google Maps', 'Python', 'Django + DRF', 'MySQL', 'Azure', 'AWS', 'CrewAI', 'Wappalyzer'],
+			'Higher ed had a hub problem: institutions and vendors in one directory, nobody owning the plumbing. I took it from database to deployment, led two developers, grew it to ~2k people with ~300 paying vendors, and the CEO closed a $250k seed with Newchip. I also moved us from AWS to Azure for $20k+ savings over two years, and wired Stripe, Algolia, and an early OpenAI workflow.',
+		tech: ['Vue.js', 'Vuetify', 'Stripe', 'Algolia', 'Google Maps', 'Python', 'Django + DRF', 'MySQL', 'Azure', 'AWS', 'CrewAI', 'Wappalyzer', 'OpenAI API'],
 		url: 'https://edtechconnect.com/',
 		linkLabel: 'edtechconnect.com',
+		location: 'Sacramento, CA (remote)',
 		featured: true,
 		year: '2020–2025',
 	},
@@ -86,10 +145,11 @@ export const projects: Project[] = [
 		role: 'Owner / CTO',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Language learners kept getting stuck with apps that need a connection. Ours works offline, and a few hundred people have learned thousands of words with it.',
+			'Language learners in Southeast Asia had sub-par apps, if any. We built one that keeps working offline, and a few hundred people have learned thousands of words on it. A team of six, a move from Firestore to SQLite and Azure Blob storage behind a single merged Functions API, checksum-verified lesson packs, and a webhook that honours GDPR deletion requests. No product-market fit: it is free.',
 		tech: ['Flutter', 'Dart', 'Azure', 'TypeScript', 'Node.js', 'SQLite', 'Firestore', 'Firebase Auth', 'Astro', 'GitHub Actions', 'Playwright', 'LLMs'],
 		url: 'https://dalo.app/',
 		linkLabel: 'dalo.app',
+		location: 'Chiang Mai, Thailand',
 		featured: true,
 		year: '2022–2025',
 	},
@@ -97,10 +157,12 @@ export const projects: Project[] = [
 		name: 'Schooly.co.il',
 		role: 'DevOps Engineer',
 		category: 'Ventures & Leadership',
-		outcome: 'Kept 500+ schools online with auto-scaling and high availability. It was a one-person ops job.',
-		tech: ['Rancher', 'Kubernetes', 'Docker', 'AWS', 'Nginx'],
+		outcome:
+			'Half a thousand Israeli schools ran on one SaaS with recurring downtime and no ops team. I rebuilt the deployment for auto-scaling and high availability, and it held 100% measured uptime until I handed it off.',
+		tech: ['Rancher', 'Kubernetes', 'Docker', 'Terraform', 'AWS', 'Nginx', 'high availability'],
 		url: 'https://schooly.co.il/',
 		linkLabel: 'schooly.co.il',
+		location: 'Caesarea, Israel (remote)',
 		featured: true,
 		year: '2018',
 	},
@@ -108,7 +170,7 @@ export const projects: Project[] = [
 		name: 'SitePoint',
 		role: 'Author',
 		category: 'Technical Writing',
-		outcome: 'Wrote deep-dive engineering articles and books that developers still come back to.',
+		outcome: 'Seven years of deep-dive engineering articles and books that developers still come back to.',
 		tech: ['Docker', 'DevOps', 'Cloud computing', 'Deep work', 'Atom', 'data serialization'],
 		url: 'https://www.sitepoint.com/author/luzdealba/',
 		linkLabel: 'sitepoint.com/author/luzdealba',
@@ -117,6 +179,7 @@ export const projects: Project[] = [
 			{ label: 'books', url: 'https://www.sitepoint.com/premium/search/?q=lucero' },
 		],
 		featured: true,
+		year: '2016–2023',
 	},
 	{
 		name: 'Organisation Development Tools Institute',
@@ -124,6 +187,8 @@ export const projects: Project[] = [
 		category: 'Ventures & Leadership',
 		outcome: 'Built a paying-customer multilingual evaluation SaaS with Stripe and pandas for the Irish think tank.',
 		tech: ['Django', 'PostgreSQL', 'Allauth', 'Stripe', 'pandas'],
+		location: 'Dublin, Ireland (remote)',
+		year: '2018–2021',
 	},
 	{
 		name: 'ActionPlanNow',
@@ -131,15 +196,18 @@ export const projects: Project[] = [
 		category: 'Ventures & Leadership',
 		outcome: 'Built a paying-customer task-assignment SaaS with Twilio and AWS S3 for a Texas company.',
 		tech: ['Django', 'PostgreSQL', 'Allauth', 'Twilio'],
+		location: 'Austin, TX (remote)',
+		year: '2018–2021',
 	},
 	{
 		name: '7 Espejos',
 		role: 'Director & Founder (sold)',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Founded and sold an Argentine software, web development, hosting, and Linux support company. Government agencies were clients; the team was four.',
+			'Founded and sold an Argentine software, web development, hosting, and Linux support company. Government agencies were clients, the team was four, and it is still operating.',
 		tech: ['Linux', 'Hosting'],
 		url: 'http://7espejos.com',
+		location: 'Buenos Aires, Argentina',
 		year: '2008–2014',
 	},
 	{
@@ -149,21 +217,27 @@ export const projects: Project[] = [
 		outcome: 'Ran web development, programming, and SEO for a British company, mostly e-commerce.',
 		tech: ['PHP', 'HTML', 'CSS', 'JS', 'SEO'],
 		url: 'https://www.sankesolutions.co.uk/',
+		location: 'Wales, United Kingdom (remote)',
+		year: '2006–2008',
 	},
 	{
 		name: 'IRIS on MIRROR',
 		role: 'Co-Owner & Tech Lead',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Led web development and IT security for an Argentine firm, with international orgs (Greenpeace) and financial companies among its clients.',
+			'Led web development and IT security for an Argentine firm serving Greenpeace and financial companies. We built one of the country\'s most popular property search engines, and it still runs today.',
 		tech: ['Web', 'Security'],
+		location: 'Buenos Aires, Argentina',
+		year: '2005–2006',
 	},
 	{
 		name: 'Algorithmic Trading R&D',
 		role: 'Researcher (NDA)',
 		category: 'Software Development',
-		outcome: 'Designed, parameterized, and backtested trading algorithms.',
+		outcome:
+			'Researched strategies for a trading firm under NDA: designed and parameterized the algos, then built a backtesting harness so a strategy could prove itself before it risked real capital.',
 		tech: ['Python', 'pandas', 'NumPy', 'Matplotlib', 'data modelling', 'statistical analysis'],
+		year: '2016–2018',
 	},
 	{
 		name: 'Affiliate Marketing System Backend',
@@ -173,6 +247,7 @@ export const projects: Project[] = [
 		tech: ['Linux', 'Apache', 'MySQL', 'PHP'],
 		url: 'https://drive.google.com/file/d/0BykIuP0J6kLHZlN4SzlmdENRc0E/view?resourcekey=0-9swYpFz42Cy0n6JJd7jJzA',
 		linkLabel: 'DB schema',
+		year: '2009–2010',
 	},
 	{
 		name: 'Télam Correspondence DB',
@@ -181,6 +256,7 @@ export const projects: Project[] = [
 		outcome:
 			'Built the database and interface for the Argentinian government news agency, so correspondence stopped being a pile of paper. Auditing, search, and reports.',
 		tech: ['Linux', 'Apache', 'MySQL', 'PHP', 'ACLs'],
+		year: '2006–2008',
 	},
 	{
 		name: 'Greenpeace Argentina',
@@ -189,14 +265,17 @@ export const projects: Project[] = [
 		outcome:
 			'Built the intake DB that let volunteers keep Toxics Campaign reports from many sources in one place.',
 		tech: ['Linux', 'Apache', 'MySQL', 'PHP'],
+		year: '2005',
 	},
 	{
 		name: 'BUSCADOR-PROP.com.ar',
 		role: 'Developer',
 		category: 'Software Development',
-		outcome: 'Built a real estate search engine grouping dozens of Argentine agencies with rich filters.',
+		outcome:
+			'Argentine buyers could not search across competing agencies, so we built a real estate search engine that grouped dozens of them, with filters for city and region. It is still running.',
 		tech: ['Linux', 'Apache', 'MySQL', 'PHP'],
 		url: 'https://www.buscadorprop.com.ar/',
+		year: '2006',
 	},
 	{
 		name: 'The Waston Saving Co. S.A.',
@@ -205,6 +284,7 @@ export const projects: Project[] = [
 		outcome:
 			'Hooked a public financial-services site up to the in-company LAN, so people could check their own standing instead of phoning the branch.',
 		tech: ['Linux', 'Apache', 'MySQL', 'PHP'],
+		year: '2005',
 	},
 	{
 		name: 'Compose.io',
@@ -214,6 +294,7 @@ export const projects: Project[] = [
 		tech: ['PostgreSQL', 'Python', 'Full-text search'],
 		url: 'https://web.archive.org/web/20230127172534/https://www.compose.com/articles/mastering-postgresql-tools-full-text-search-and-phrase-search/',
 		linkLabel: 'archived article',
+		year: '2016–2018',
 	},
 	{
 		name: 'DigitalOcean',
@@ -223,6 +304,7 @@ export const projects: Project[] = [
 		tech: ['Docker', 'Linux', 'debugging'],
 		url: 'https://www.digitalocean.com/community/tutorials/how-to-debug-and-fix-common-docker-issues',
 		linkLabel: 'DigitalOcean tutorials',
+		year: '2016',
 	},
 ];
 
@@ -237,11 +319,12 @@ export const homeProjects: Project[] = [
 		role: 'Co-Founder / Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Thai companies lose EU contracts to compliance stuff. I automated boring parts, and won a Board of Investment endorsement. Harnix is an AI readiness scanner that scores a repo\'s context and ranks gaps.',
+			'Thai manufacturers were losing EU contracts to paperwork they could not read, so we automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labour rules, and earned the Thai Board of Investment endorsement. Harnix came out of the same itch: 13 weighted checks that score what a repo is missing before an agent starts guessing.',
 		tech: ['Harness engineering', 'TypeScript', 'Node.js', 'Zod', 'Vitest', 'GitHub Actions'],
 		links: [
 			{ label: 'demo.anakotai.com', url: 'https://demo.anakotai.com/' },
 			{ label: 'github.com/anakotai/harnix', url: 'https://github.com/anakotai/harnix' },
+			{ label: 'docs.harnix.dev', url: 'https://docs.harnix.dev' },
 		],
 		year: '2025–2026',
 	},
@@ -538,7 +621,7 @@ export const publications: Publication[] = [
 		topic: 'PostgreSQL',
 	},
 	{
-		title: 'Best Backend as a Service (BaaS) in 2024',
+		title: 'Best Backend as a Service (BaaS)',
 		url: 'https://www.sitepoint.com/best-backend-as-a-service-baas-in-2023/',
 		date: 'Aug 10, 2023',
 		year: '2023',
@@ -760,6 +843,12 @@ export const beyond = [
 	{
 		title: 'Biology roots',
 		body: 'I studied biology before software, which is probably why I think in systems.',
+	},
+	{
+		title: 'Four years of school',
+		body: 'Between companies I went back to studying on my own terms: 80+ courses in computer science, STEM, and economics from Caltech, Brown, Yale, and others. It is also where English and Portuguese stopped being second languages.',
+		url: CERTIFICATIONS_DOC_URL,
+		linkLabel: 'the full list',
 	},
 	{
 		title: 'Documentary',

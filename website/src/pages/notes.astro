@@ -1,0 +1,147 @@
+---
+import Header from '../components/site/Header.astro';
+import Footer from '../components/site/Footer.astro';
+import '../styles/site.css';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="Notes by Emiliano Bazaes: an outage, a migration, and a fine-tuning bet that did not pay off, each with what he got wrong."
+		/>
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<title>Notes, Emiliano Bazaes</title>
+	</head>
+	<body class="site">
+		<Header current="notes" />
+
+		<main id="main" class="container">
+			<header class="page-head">
+				<p class="eyebrow">Notes</p>
+				<h1>Three things that went wrong</h1>
+				<p class="lede">
+					Every story about competence hides a decision. These keep the decision visible, and each
+					one ends with the part I would do differently.
+				</p>
+			</header>
+
+			<article class="note">
+				<h2>The bill that was a design signal</h2>
+				<p>
+					At EdTech Connect the AWS invoice was climbing faster than the product justified. I
+					brought our CEO two things: the number, and Microsoft for Startups Azure credits, which
+					made a real cost-benefit analysis possible instead of an argument about loyalty to a
+					platform. We did the analysis together, then I staged the migration: the boring services
+					first, the stateful ones once I understood what leaned on AWS-specific behaviour, and a
+					rollback path for every step. Over the next two years that was $20k+ we did not spend.
+				</p>
+				<p class="wrong">
+					<strong>What I got wrong:</strong> I made the case on cost before I had a map of the
+					dependencies. The plan survived because the analysis forced the conversation early, not
+					because I had been careful. A rising bill is usually a design signal first, and a finance
+					problem second.
+				</p>
+				<p>
+					The follow-up is the habit: when the invoice starts telling a story, read it before you
+					negotiate with it.
+				</p>
+			</article>
+
+			<article class="note">
+				<h2>The deployment that took us down</h2>
+				<p>
+					We were mid-redesign, tested on a beta provision, and ran a blue/green deployment. The
+					site went down anyway. I worked overnight. The AWS logs led to a schema change I had made
+					in production just before the deploy; it collided with the staged migrations. We had
+					database backups, but the system could only roll back files, not restore the database to a
+					point in time, so "roll back" was not a move I had. I repaired the migration by hand and
+					the site came back up.
+				</p>
+				<p class="wrong">
+					<strong>What I got wrong:</strong> I treated a production schema change as a small errand
+					instead of part of the deployment. Same blast radius, none of the ceremony.
+				</p>
+				<p>
+					The follow-up matters more than the fix: we implemented database rollback, so the next
+					incident would have a floor.
+				</p>
+			</article>
+
+			<article class="note">
+				<h2>The fine-tune that lost to a prompt</h2>
+				<p>
+					A couple of years ago I spent weeks fine-tuning a model and earned a moderate improvement
+					for a bill that never quite stopped growing. Then GPT shipped a minor version bump, and a
+					handful of well-chosen examples in the system prompt did the same job for a fraction of
+					the cost.
+				</p>
+				<p class="wrong">
+					<strong>What I got wrong:</strong> I optimised the model before I had bounded the problem.
+					Fine-tuning was the interesting work, and it was also the expensive answer to a question
+					that two examples could settle.
+				</p>
+				<p>
+					Fine-tuning still earns its place when the task is narrow, the data is clean, and you need
+					latency or cost that prompting cannot reach. Everywhere else the prompt is the cheaper
+					experiment, so I run it first.
+				</p>
+			</article>
+		</main>
+
+		<Footer />
+	</body>
+</html>
+
+<style>
+	main {
+		padding-block: clamp(2.5rem, 6vh, 4rem) 2rem;
+	}
+
+	.page-head {
+		max-width: 44rem;
+		margin-bottom: clamp(2rem, 5vh, 3rem);
+	}
+
+	h1,
+	h2 {
+		font-family: Georgia, 'Times New Roman', serif;
+		font-weight: 600;
+	}
+
+	h1 {
+		font-size: clamp(2.2rem, 1.6rem + 3vw, 3.4rem);
+	}
+
+	.note {
+		max-width: 42rem;
+		padding-block: 1.8rem;
+		border-top: 1px solid var(--rule);
+	}
+
+	.note:first-of-type {
+		border-top: none;
+		padding-top: 0;
+	}
+
+	.note h2 {
+		font-size: clamp(1.35rem, 1.15rem + 0.9vw, 1.75rem);
+		margin-bottom: 0.8rem;
+	}
+
+	.note p {
+		margin: 0 0 0.9rem;
+	}
+
+	.wrong {
+		border-left: 3px solid var(--accent);
+		padding-left: 1rem;
+		color: var(--muted);
+	}
+
+	.wrong strong {
+		color: var(--fg);
+	}
+</style>

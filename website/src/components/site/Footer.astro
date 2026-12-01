@@ -1,11 +1,17 @@
 ---
-import { profile, RESUME_PDF_URL } from '../../data/profile.ts';
+import { profile, languages, RESUME_PDF_URL } from '../../data/profile.ts';
 ---
 
 <footer class="footer no-print">
 	<div class="container inner">
-		<div>
+		<div class="pitch">
 			<h2>Reach out, I'm happy to talk.</h2>
+			<p class="where">{profile.location}</p>
+			<p class="langs">
+				{languages.map((l, i) => (
+					<span>{i > 0 && '· '}{l.name} <span class="level">({l.level})</span></span>
+				))}
+			</p>
 		</div>
 		<div class="cta">
 			<a class="btn btn-primary" href={`mailto:${profile.email}`}>Email</a>
@@ -38,6 +44,23 @@ import { profile, RESUME_PDF_URL } from '../../data/profile.ts';
 		font-family: Georgia, 'Times New Roman', serif;
 		font-weight: 600;
 		margin: 0;
+	}
+
+	.where {
+		margin: 0.7rem 0 0;
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--muted);
+	}
+
+	.langs {
+		margin: 0.2rem 0 0;
+		font-size: 0.85rem;
+		color: var(--muted);
+	}
+
+	.langs .level {
+		color: #96938c;
 	}
 
 	.cta {

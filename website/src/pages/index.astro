@@ -6,6 +6,8 @@ import '../styles/site.css';
 import {
 	profile,
 	stats,
+	practices,
+	practiceStack,
 	homeProjects,
 	certGroups,
 	featuredPublications,
@@ -34,6 +36,7 @@ import {
 				<div class="intro">
 					<h1>I'm Emiliano</h1>
 					<p class="role">{profile.role}</p>
+					<p class="status"><span class="dot" aria-hidden="true"></span>{profile.availability}</p>
 					<p class="lede">
 						{profile.tagline} I built and led engineering for venture-backed products end-to-end.
 						I've shipped high-availability DevOps and systems that run themselves.
@@ -66,7 +69,7 @@ import {
 			<section id="watch" class="band">
 				<div class="container">
 					<p class="eyebrow">Meet me</p>
-					<h2>Ninety seconds, in my own words.</h2>
+					<h2>Two minutes, in my own words.</h2>
 					<div class="video-wrap">
 						<VideoEmbed id={VIDEO_ID} />
 					</div>
@@ -89,7 +92,7 @@ import {
 								{p.year && <span class="year">{p.year}</span>}
 							</div>
 							<h3>{p.name}</h3>
-							<p class="meta">{p.role}</p>
+							<p class="meta">{p.role}{p.location && ` · ${p.location}`}</p>
 							<p class="outcome">{p.outcome}</p>
 							<div class="chips" data-chip-collapse>
 								{p.tech.map((t) => <span class="chip">{t}</span>)}
@@ -111,6 +114,28 @@ import {
 						</article>
 					))}
 				</div>
+			</section>
+
+			<section id="practice" class="section container">
+				<div class="section-head">
+					<div>
+						<p class="eyebrow">How I work</p>
+						<h2>The QA part is not a checklist.</h2>
+					</div>
+				</div>
+				<div class="grid practice">
+					{practices.map((p, i) => (
+						<article class="card">
+							<span class="index">{String(i + 1).padStart(2, '0')}</span>
+							<h3>{p.title}</h3>
+							<p class="outcome">{p.body}</p>
+						</article>
+					))}
+				</div>
+				<div class="stack">
+					{practiceStack.map((t) => <span class="chip">{t}</span>)}
+				</div>
+				<a class="notes-link" href="/notes">Three things that went wrong, and what changed →</a>
 			</section>
 
 			<section class="band">
@@ -290,6 +315,26 @@ import {
 		margin: 0 0 0.9rem;
 	}
 
+	.status {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.45rem;
+		margin: -0.4rem 0 1rem;
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--muted);
+	}
+
+	.dot {
+		flex: none;
+		margin-top: 0.42rem;
+		width: 0.5rem;
+		height: 0.5rem;
+		border-radius: 50%;
+		background: #3d6b4f;
+		box-shadow: 0 0 0 3px rgba(61, 107, 79, 0.15);
+	}
+
 	.cta {
 		display: flex;
 		flex-wrap: wrap;
@@ -374,6 +419,42 @@ import {
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
 		gap: 1.1rem;
+	}
+
+	.practice {
+		grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
+	}
+
+	.practice .index {
+		font-size: 0.8rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		color: var(--accent);
+	}
+
+	.practice h3 {
+		margin: 0.4rem 0 0.55rem;
+	}
+
+	.practice .outcome {
+		margin-bottom: 0;
+	}
+
+	.stack {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.4rem;
+		margin-top: 1.8rem;
+	}
+
+	.notes-link {
+		display: block;
+		margin-top: 1.1rem;
+		text-align: center;
+		font-size: 0.9rem;
+		font-weight: 600;
+		text-decoration: none;
 	}
 
 	.card {
@@ -574,16 +655,21 @@ import {
 		}
 		.lede {
 			grid-column: 1 / -1;
+			grid-row: 4;
+		}
+		.status {
+			grid-column: 1 / -1;
 			grid-row: 3;
+			margin: 0;
 		}
 		.cta {
 			grid-column: 1 / -1;
-			grid-row: 4;
+			grid-row: 5;
 			margin-top: 0.5rem;
 		}
 		.stats {
 			grid-column: 1 / -1;
-			grid-row: 5;
+			grid-row: 6;
 			margin-top: 1.5rem;
 		}
 	}

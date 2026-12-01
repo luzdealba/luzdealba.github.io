@@ -2,10 +2,9 @@
 import Header from '../components/site/Header.astro';
 import Footer from '../components/site/Footer.astro';
 import '../styles/site.css';
-import { certGroups } from '../data/profile.ts';
+import { certGroups, CERTIFICATIONS_DOC_URL } from '../data/profile.ts';
 
-const DOC_URL =
-	'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit';
+const DOC_URL = CERTIFICATIONS_DOC_URL;
 ---
 
 <html lang="en">
@@ -37,8 +36,8 @@ const DOC_URL =
 						<span><strong>3</strong> domains</span>
 						<span><strong>30+</strong> institutions</span>
 					</div>
-					<a class="btn btn-primary hero-cta" href={DOC_URL} target="_blank" rel="noopener">
-						View the complete list (80+) ↗
+					<a class="btn hero-cta" href={DOC_URL} target="_blank" rel="noopener">
+						The complete list (80+) ↗
 					</a>
 				</header>
 			</div>
