@@ -12,3 +12,10 @@
   status: done
   repo: luzdealba.github.io
   ref: "#20"
+
+- date: 2026-12-02 14:08
+  task: Add the trading ranking story to Notes and the story bank
+  who: Emi
+  status: done
+  repo: luzdealba.github.io
+  ref: "#21"

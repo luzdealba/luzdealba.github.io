@@ -10,7 +10,7 @@ import '../styles/site.css';
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta
 			name="description"
-			content="Notes by Emiliano Bazaes: an outage, a migration, and a fine-tuning bet that did not pay off, each with what he got wrong."
+			content="Notes by Emiliano Bazaes: an outage, a migration, a fine-tune that did not pay off, and a ranking that could not tell luck from skill, each with what he got wrong."
 		/>
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<title>Notes, Emiliano Bazaes</title>
@@ -21,7 +21,7 @@ import '../styles/site.css';
 		<main id="main" class="container">
 			<header class="page-head">
 				<p class="eyebrow">Notes</p>
-				<h1>Three things that went wrong</h1>
+				<h1>Four things that went wrong</h1>
 				<p class="lede">
 					Every story about competence hides a decision. These keep the decision visible, and each
 					one ends with the part I would do differently.
@@ -35,7 +35,7 @@ import '../styles/site.css';
 					brought our CEO two things: the number, and Microsoft for Startups Azure credits, which
 					made a real cost-benefit analysis possible instead of an argument about loyalty to a
 					platform. We did the analysis together, then I staged the migration: the boring services
-					first, the stateful ones once I understood what leaned on AWS-specific behaviour, and a
+					first, the stateful ones once I understood what leaned on AWS-specific behavior, and a
 					rollback path for every step. Over the next two years that was $20k+ we did not spend.
 				</p>
 				<p class="wrong">
@@ -79,7 +79,7 @@ import '../styles/site.css';
 					the cost.
 				</p>
 				<p class="wrong">
-					<strong>What I got wrong:</strong> I optimised the model before I had bounded the problem.
+					<strong>What I got wrong:</strong> I optimized the model before I had bounded the problem.
 					Fine-tuning was the interesting work, and it was also the expensive answer to a question
 					that two examples could settle.
 				</p>
@@ -87,6 +87,27 @@ import '../styles/site.css';
 					Fine-tuning still earns its place when the task is narrow, the data is clean, and you need
 					latency or cost that prompting cannot reach. Everywhere else the prompt is the cheaper
 					experiment, so I run it first.
+				</p>
+			</article>
+
+			<article class="note">
+				<h2>The ranking that could not tell luck from skill</h2>
+				<p>
+					A trading research pipeline swept 1.1M parameter combinations across indicators and
+					timeframes, then ranked them by how well they performed. At that many simultaneous tests,
+					a 5% significance level produces roughly 57,000 false positives before a single strategy is
+					real. The report answered "which is best" when the question that mattered was "which is
+					distinguishable from noise".
+				</p>
+				<p class="wrong">
+					<strong>What I got wrong:</strong> I treated a search result as a finding. The pipeline
+					could rank anything; nothing in it could say whether the winner existed.
+				</p>
+				<p>
+					The fix was to move the threshold out of my head and into the report: Bonferroni and Holm
+					corrections, Harvey and Liu's haircut Sharpe ratio, and the corrected t-statistic printed
+					in the header beside the results. The bar went from 2 to 5.47. Fewer strategies cleared it,
+					which was the point.
 				</p>
 			</article>
 		</main>
