@@ -96,8 +96,8 @@ export const projects: Project[] = [
 		role: 'Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Watching an agent run is like watching someone think out loud, and nothing tells you whether it is stuck or slow. Daybook sits beside 7 harnesses through shell hooks and plugins, flags dead processes as blocked, and keeps cron activity next to the projects and workstation tooling it belongs to. It ships with 18 ADRs and deterministic fixtures.',
-		tech: ['Rust', 'Astro', 'TypeScript', 'React SSR', 'Tailwind CSS', 'Python', 'agent harness integrations'],
+			'Watching an agent run is like watching someone think out loud, and nothing tells you whether it is stuck or slow. Daybook sits beside 7 harnesses through shell hooks and plugins, turns stalled loops into one flagged queue instead of manual polling, and keeps cron activity next to the projects it belongs to. 18 ADRs and deterministic fixtures keep it testable.',
+		tech: ['Astro', 'TypeScript', 'React SSR', 'Tailwind CSS', 'Python', 'agent harness integrations'],
 		year: '2026',
 	},
 	{
@@ -105,7 +105,7 @@ export const projects: Project[] = [
 		role: 'Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Repos are messy, and agents burn a whole session rediscovering stuff. Harnix runs 13 weighted checks across 6 categories, scores what a codebase is missing, and ranks gaps before the agent starts guessing. It works offline with zero-telemetry, and reports in markdown, HTML, and versioned JSON so agents and humans act on the same numbers.',
+			'Repos are messy, and agents burn a whole session rediscovering stuff. Harnix runs 13 weighted checks across 6 categories, scores what a codebase is missing, and ranks the gaps before the agent starts guessing. Zero telemetry, 650+ downloads a month, and reports in markdown, HTML, and versioned JSON so agents and humans act on the same numbers.',
 		tech: ['TypeScript', 'Node.js', 'pnpm', 'Zod', 'Vitest', 'GitHub Actions', 'context engineering'],
 		links: [
 			{ label: 'github.com/anakotai/harnix', url: 'https://github.com/anakotai/harnix' },
@@ -119,7 +119,7 @@ export const projects: Project[] = [
 		role: 'Co-Founder',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Thai manufacturers selling into the EU were losing contracts to paperwork they could not read. We automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labour rules, priced it in three tiers from $400 to $2,000+ a month, and earned the Thai Board of Investment endorsement. I have since left the operating role, and I kept the software, open-sourced it, and still maintain it.',
+			'Thai manufacturers selling into the EU were losing contracts to paperwork they could not read. We automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labor rules, priced it in three tiers from $400 to $2,000+ a month, and earned the Thai Board of Investment endorsement. I have since left the operating role, and I kept the software, open-sourced it, and still maintain it.',
 		tech: ['Astro', 'GitHub Projects', 'Harness engineering', 'TypeScript', 'Node.js'],
 		url: 'https://demo.anakotai.com/',
 		linkLabel: 'demo.anakotai.com',
@@ -132,7 +132,7 @@ export const projects: Project[] = [
 		role: 'Fractional CTO',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Higher ed had a hub problem: institutions and vendors in one directory, nobody owning the plumbing. I took it from database to deployment, led two developers, grew it to ~2k people with ~300 paying vendors, and the CEO closed a $250k seed with Newchip. I also moved us from AWS to Azure for $20k+ savings over two years, and wired Stripe, Algolia, and an early OpenAI workflow.',
+			'Higher ed had a hub problem: institutions and vendors in one directory, nobody owning the plumbing. I took it from database to deployment, led two developers, grew it to ~2k people and ~300 paying customers over five years, and the CEO closed a $250k seed with Newchip. I also moved us from AWS to Azure for $20k+ savings over two years, and wired Stripe, Algolia, and an early OpenAI workflow.',
 		tech: ['Vue.js', 'Vuetify', 'Stripe', 'Algolia', 'Google Maps', 'Python', 'Django + DRF', 'MySQL', 'Azure', 'AWS', 'CrewAI', 'Wappalyzer', 'OpenAI API'],
 		url: 'https://edtechconnect.com/',
 		linkLabel: 'edtechconnect.com',
@@ -145,7 +145,7 @@ export const projects: Project[] = [
 		role: 'Owner / CTO',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Language learners in Southeast Asia had subpar apps, if any. We built one that keeps working offline, and a few hundred people have learned thousands of words on it. A team of six, a move from Firestore to SQLite and Azure Blob storage behind a single merged Functions API, checksum-verified lesson packs, and a webhook that honours GDPR deletion requests. No product-market fit: it is free.',
+			'Language learners in Southeast Asia had subpar apps, if any. We built one that keeps working offline, and 600+ people have learned thousands of words on it. A team of six, a move from Firestore to SQLite and Azure Blob storage behind a single merged Functions API, checksum-verified lesson packs, and a webhook that honors GDPR deletion requests. No product-market fit: it is free.',
 		tech: ['Flutter', 'Dart', 'Azure', 'TypeScript', 'Node.js', 'SQLite', 'Firestore', 'Firebase Auth', 'Astro', 'GitHub Actions', 'Playwright', 'LLMs'],
 		url: 'https://dalo.app/',
 		linkLabel: 'dalo.app',
@@ -170,7 +170,7 @@ export const projects: Project[] = [
 		name: 'SitePoint',
 		role: 'Author',
 		category: 'Technical Writing',
-		outcome: 'Seven years of deep-dive engineering articles and books that developers still come back to.',
+		outcome: 'Seven years and 25 articles and books of deep-dive engineering writing that developers still come back to.',
 		tech: ['Docker', 'DevOps', 'Cloud computing', 'Deep work', 'Atom', 'data serialization'],
 		url: 'https://www.sitepoint.com/author/luzdealba/',
 		linkLabel: 'sitepoint.com/author/luzdealba',
@@ -185,7 +185,7 @@ export const projects: Project[] = [
 		name: 'Organisation Development Tools Institute',
 		role: 'Lead Developer',
 		category: 'Ventures & Leadership',
-		outcome: 'Built a paying-customer multilingual evaluation SaaS with Stripe and pandas for the Irish think tank.',
+		outcome: 'Built the multilingual evaluation platform behind an Irish think tank: 166 assessment constructs across 58 knowledge bases, Stripe billing, and an Excel importer that turned the institute\'s spreadsheets into Django models.',
 		tech: ['Django', 'PostgreSQL', 'Allauth', 'Stripe', 'pandas'],
 		location: 'Dublin, Ireland (remote)',
 		year: '2018–2021',
@@ -194,7 +194,7 @@ export const projects: Project[] = [
 		name: 'ActionPlanNow',
 		role: 'Lead Developer',
 		category: 'Ventures & Leadership',
-		outcome: 'Built a paying-customer task-assignment SaaS with Twilio and AWS S3 for a Texas company.',
+		outcome: 'A law firm sent action plans to clients by hand, so I built the task-assignment SaaS that replaced the spreadsheets: Twilio reminders, AWS S3, and 24 paying customers.',
 		tech: ['Django', 'PostgreSQL', 'Allauth', 'Twilio'],
 		location: 'Austin, TX (remote)',
 		year: '2018–2021',
@@ -235,8 +235,8 @@ export const projects: Project[] = [
 		role: 'Researcher (NDA)',
 		category: 'Software Development',
 		outcome:
-			'Researched strategies for a trading firm under NDA: designed and parameterized the algos, then built a backtesting harness so a strategy could prove itself before it risked real capital.',
-		tech: ['Python', 'pandas', 'NumPy', 'Matplotlib', 'data modelling', 'statistical analysis'],
+			'Researched strategies for a trading firm under NDA: designed and parameterized the algos, then built the harness that could tell luck from skill. 140+ indicators across 16 timeframes on tick data, slippage and latency modeled, and a Bonferroni correction over 1.1M strategy combinations.',
+		tech: ['Python', 'pandas', 'NumPy', 'Matplotlib', 'data modeling', 'statistical analysis'],
 		year: '2016–2018',
 	},
 	{
@@ -272,7 +272,7 @@ export const projects: Project[] = [
 		role: 'Developer',
 		category: 'Software Development',
 		outcome:
-			'Argentine buyers could not search across competing agencies, so we built a real estate search engine that grouped dozens of them, with filters for city and region. It is still running.',
+			'Argentine buyers could not search across competing agencies, so we built a real estate search engine that put them in one place, with filters for city and region. It is still running.',
 		tech: ['Linux', 'Apache', 'MySQL', 'PHP'],
 		url: 'https://www.buscadorprop.com.ar/',
 		year: '2006',
@@ -290,7 +290,7 @@ export const projects: Project[] = [
 		name: 'Compose.io',
 		role: 'Guest Author',
 		category: 'Technical Writing',
-		outcome: 'Wrote long-form PostgreSQL and Python pieces for the DBaaS company.',
+		outcome: 'Wrote seven long-form PostgreSQL and Python pieces for the DBaaS company.',
 		tech: ['PostgreSQL', 'Python', 'Full-text search'],
 		url: 'https://web.archive.org/web/20230127172534/https://www.compose.com/articles/mastering-postgresql-tools-full-text-search-and-phrase-search/',
 		linkLabel: 'archived article',
@@ -319,7 +319,7 @@ export const homeProjects: Project[] = [
 		role: 'Co-Founder / Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
-			'Thai manufacturers were losing EU contracts to paperwork they could not read, so we automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labour rules, and earned the Thai Board of Investment endorsement. Harnix came out of the same itch: 13 weighted checks that score what a repo is missing before an agent starts guessing.',
+			'Thai manufacturers were losing EU contracts to paperwork they could not read, so we automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labor rules, and earned the Thai Board of Investment endorsement. Harnix came out of the same itch: 13 weighted checks that score what a repo is missing before an agent starts guessing, now at 650+ downloads a month.',
 		tech: ['Harness engineering', 'TypeScript', 'Node.js', 'Zod', 'Vitest', 'GitHub Actions'],
 		links: [
 			{ label: 'demo.anakotai.com', url: 'https://demo.anakotai.com/' },
