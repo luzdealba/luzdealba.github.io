@@ -1,5 +1,4 @@
-export const RESUME_PDF_URL =
-	'https://docs.google.com/document/d/1L_7An3Fu_9-PUQZF-k5HJGZqDmK8HiA86VOLCsSp7bU/export?format=pdf';
+export const RESUME_PDF_URL = '/Emiliano-Bazaes-Resume.pdf';
 
 export const PROJECTS_DOC_URL =
 	'https://docs.google.com/document/d/1RMQwA8YTadTe7DuLFe25bnoeI7xeigs_h2gHQKlmHyQ/edit';
@@ -30,7 +29,8 @@ export const languages = [
 	{ name: 'Spanish', level: 'native' },
 	{ name: 'English', level: 'full professional' },
 	{ name: 'Portuguese', level: 'full professional' },
-	{ name: 'Bulgarian, Serbian, Thai', level: 'working' },
+	{ name: 'Bulgarian, Serbian', level: 'intermediate' },
+	{ name: 'Thai', level: 'basic' },
 ];
 
 export const stats = [
@@ -141,7 +141,7 @@ export const projects: Project[] = [
 		year: '2020–2025',
 	},
 	{
-		name: 'Dalo · Aksarapak',
+		name: 'Aksarapak (Dalo)',
 		role: 'Owner / CTO',
 		category: 'Ventures & Leadership',
 		outcome:
@@ -212,7 +212,7 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'Sanke Solutions',
-		role: 'CTO',
+		role: 'Fractional CTO',
 		category: 'Ventures & Leadership',
 		outcome: 'Ran web development, programming, and SEO for a British company, mostly e-commerce.',
 		tech: ['PHP', 'HTML', 'CSS', 'JS', 'SEO'],
@@ -250,7 +250,7 @@ export const projects: Project[] = [
 		year: '2009–2010',
 	},
 	{
-		name: 'Télam Correspondence DB',
+		name: 'Télam Correspondence Database',
 		role: 'Developer',
 		category: 'Software Development',
 		outcome:
@@ -311,7 +311,7 @@ export const projects: Project[] = [
 export const featuredProjects = projects.filter((p) => p.featured);
 
 /** Home “Selected projects” only. Projects page keeps every entry separate. */
-const homeOmit = new Set(['Harnix', 'Anakot.AI', 'Dalo · Aksarapak', 'SitePoint']);
+const homeOmit = new Set(['Harnix', 'Anakot.AI', 'Aksarapak (Dalo)', 'SitePoint']);
 
 export const homeProjects: Project[] = [
 	{
@@ -336,7 +336,7 @@ const projectOrder = [
 	'Harnix',
 	'Anakot.AI',
 	'EdTech Connect',
-	'Dalo · Aksarapak',
+	'Aksarapak (Dalo)',
 	'Schooly.co.il',
 	'SitePoint',
 	'Compose.io',
@@ -349,7 +349,7 @@ const projectOrder = [
 	'Organisation Development Tools Institute',
 	'ActionPlanNow',
 	'IRIS on MIRROR',
-	'Télam Correspondence DB',
+	'Télam Correspondence Database',
 	'Greenpeace Argentina',
 	'The Waston Saving Co. S.A.',
 ];
@@ -379,7 +379,7 @@ export const certGroups: CertGroup[] = [
 	{
 		title: 'Applied AI & Agents',
 		blurb: 'Building, evaluating, and securing agentic systems with frontier providers.',
-		count: '23',
+		count: '33',
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.9xndo7jyuyge',
 		items: [
@@ -402,7 +402,7 @@ export const certGroups: CertGroup[] = [
 	{
 		title: 'Data, Math & Computer Science',
 		blurb: 'Foundations from Rice, Stanford, Caltech, Duke, UC Berkeley, and more.',
-		count: '28',
+		count: '42',
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.32pk68z304mh',
 		items: [
@@ -423,7 +423,7 @@ export const certGroups: CertGroup[] = [
 	{
 		title: 'Economics, Finance & Management',
 		blurb: 'Wharton, Columbia, Yale, Bocconi, Michigan, MIT, and Stanford.',
-		count: '19',
+		count: '23',
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.71zthe4ex9if',
 		items: [

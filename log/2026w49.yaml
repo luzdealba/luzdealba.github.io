@@ -19,3 +19,10 @@
   status: done
   repo: luzdealba.github.io
   ref: "#21"
+
+- date: 2026-12-03 19:19
+  task: Serve the two-page résumé and sync the profile data
+  who: Emi
+  status: done
+  repo: luzdealba.github.io
+  ref: "#22"
