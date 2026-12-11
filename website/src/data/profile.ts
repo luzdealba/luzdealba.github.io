@@ -1,4 +1,4 @@
-export const RESUME_PDF_URL = '/Emiliano-Bazaes-Resume.pdf';
+export const RESUME_PDF_URL = '/Emiliano-Bazaes-resume.pdf';
 
 export const PROJECTS_DOC_URL =
 	'https://docs.google.com/document/d/1RMQwA8YTadTe7DuLFe25bnoeI7xeigs_h2gHQKlmHyQ/edit';
