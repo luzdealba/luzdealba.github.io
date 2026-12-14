@@ -115,8 +115,8 @@ export const projects: Project[] = [
 		year: '2026',
 	},
 	{
-		name: 'Anakot.AI',
-		role: 'Co-Founder',
+		name: 'Anakot',
+		role: 'Cofounder',
 		category: 'Ventures & Leadership',
 		outcome:
 			'Thai manufacturers selling into the EU were losing contracts to paperwork they could not read. We automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labor rules, priced it in three tiers from $400 to $2,000+ a month, and earned the Thai Board of Investment endorsement. I have since left the operating role, and I kept the software, open-sourced it, and still maintain it.',
@@ -311,12 +311,12 @@ export const projects: Project[] = [
 export const featuredProjects = projects.filter((p) => p.featured);
 
 /** Home “Selected projects” only. Projects page keeps every entry separate. */
-const homeOmit = new Set(['Harnix', 'Anakot.AI', 'Aksarapak (Dalo)', 'SitePoint']);
+const homeOmit = new Set(['Harnix', 'Anakot', 'Aksarapak (Dalo)', 'SitePoint']);
 
 export const homeProjects: Project[] = [
 	{
 		name: 'Anakot · Harnix',
-		role: 'Co-Founder / Creator & Maintainer',
+		role: 'Cofounder / Creator & Maintainer',
 		category: 'Ventures & Leadership',
 		outcome:
 			'Thai manufacturers were losing EU contracts to paperwork they could not read, so we automated compliance for CBAM, LkSG, CSDDD, and the EU forced-labor rules, and earned the Thai Board of Investment endorsement. Harnix came out of the same itch: 13 weighted checks that score what a repo is missing before an agent starts guessing, now at 650+ downloads a month.',
@@ -334,7 +334,7 @@ export const homeProjects: Project[] = [
 const projectOrder = [
 	'Daybook',
 	'Harnix',
-	'Anakot.AI',
+	'Anakot',
 	'EdTech Connect',
 	'Aksarapak (Dalo)',
 	'Schooly.co.il',
@@ -385,15 +385,13 @@ export const certGroups: CertGroup[] = [
 		items: [
 			{ name: 'Apply AI at Work', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/44285fef-e136-4766-8628-e85a531c63b4' },
 			{ name: 'Build with AI · OpenAI API', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/e75e79f4-dd60-4fe5-b343-1f637729df30#acc.b2jrkgnJ' },
-			{ name: 'AI Leadership', provider: 'OpenAI' },
 			{ name: 'AI capabilities and limitations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/opqee59tg4ss' },
 			{ name: 'Introduction to Subagents', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/pfasztqxqrgq' },
 			{ name: 'Evaluating AI Agents', provider: 'Arize AI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/a16e90eb-b395-41c3-b07c-b71ecc99051f' },
 			{ name: 'MCP: Build Rich-Context AI Apps', provider: 'Anthropic · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/8ef2f7c4-9d4f-4509-907b-ddbc507686df' },
 			{ name: 'Model Context Protocol: Advanced Topics', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/wvkacnsfzbef' },
 			{ name: 'Building toward Computer Use', provider: 'Anthropic · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/0855c184-5738-48ba-8499-72ad890cfa33' },
-			{ name: 'Reasoning with o1', provider: 'OpenAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/8d61a762-37c8-4f88-9bd5-9443f653e5b3' },
-			{ name: 'Multi AI Agent Systems', provider: 'CrewAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/b926d93e-b025-40d9-9356-383329fe6252' },
+			{ name: 'Multi AI Agent Systems', provider: 'CrewAI · DeepLearning.AI', url: 'https://drive.google.com/file/d/1qnQBjKjak5kcdTAPz78MTXKSkvCrl5y9/view?resourcekey=0-aMkKB5GeLra8d14nYHBEbg' },
 			{ name: 'AI Fluency: Framework & Foundations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/q759i3snuhco' },
 			{ name: 'ACP: Agent Communication Protocol', provider: 'IBM Research BeeAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/f3d14f0a-ef6c-4261-ae41-d0dd7a7e3b53' },
 			{ name: 'Building AI Browser Agents', provider: 'AGI Inc. · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/638689bb-a6b6-4070-b8bf-b5a94442e044' },
@@ -427,6 +425,7 @@ export const certGroups: CertGroup[] = [
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.71zthe4ex9if',
 		items: [
+			{ name: 'AI Leadership', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/fb54c740-9e27-453c-b807-4125bc195207' },
 			{ name: 'Financial Markets', provider: 'Yale University', url: 'https://coursera.org/verify/PSVHFUAWYZ' },
 			{ name: 'Analyzing Global Trends', provider: 'Wharton School, Penn', url: 'https://coursera.org/verify/ZAE6S6D2M6' },
 			{
@@ -746,6 +745,16 @@ export const publications: Publication[] = [
 		date: 'Feb 10, 2020',
 		year: '2020',
 		sort: 20200210,
+		venue: 'SitePoint',
+		kind: 'Article',
+		topic: 'Web Development',
+	},
+	{
+		title: 'Deep Work Tips That Will Dramatically Boost Your Productivity',
+		url: 'https://www.sitepoint.com/deep-work-tips-that-will-dramatically-boost-your-productivity/',
+		date: 'Apr 26, 2017',
+		year: '2017',
+		sort: 20170426,
 		venue: 'SitePoint',
 		kind: 'Article',
 		topic: 'Web Development',
