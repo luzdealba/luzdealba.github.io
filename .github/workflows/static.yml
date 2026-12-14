@@ -22,11 +22,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job since we're just deploying
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # Build the site and upload it as the Pages artifact in a separate job.
+  # deploy-pages looks the artifact up once, and that lookup can lag right
+  # after the upload (actions/deploy-pages#451). Deploying from another job
+  # gives the artifact time to be listed.
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -53,6 +53,15 @@ jobs:
         with:
           # Upload entire repository
           path: 'website/dist/'
+
+  # Single deploy job since we're just deploying
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
