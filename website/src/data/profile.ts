@@ -21,7 +21,7 @@ export const profile = {
 	github: 'https://github.com/luzdealba',
 	instagram: 'https://instagram.com/emilianche',
 	photo: '/emiliano.webp',
-	availability: 'Open to remote work · 15 years remote, across US and EU hours',
+	availability: 'Open to remote work · fully remote since 2006, across US and EU hours',
 	location: 'Chiang Mai, Thailand (UTC+7)',
 };
 
@@ -170,7 +170,7 @@ export const projects: Project[] = [
 		name: 'SitePoint',
 		role: 'Author',
 		category: 'Technical Writing',
-		outcome: 'Seven years and 25 articles and books of deep-dive engineering writing that developers still come back to.',
+		outcome: 'Seven years and 26 articles and books of deep-dive engineering writing that developers still come back to.',
 		tech: ['Docker', 'DevOps', 'Cloud computing', 'Deep work', 'Atom', 'data serialization'],
 		url: 'https://www.sitepoint.com/author/luzdealba/',
 		linkLabel: 'sitepoint.com/author/luzdealba',
@@ -379,13 +379,13 @@ export const certGroups: CertGroup[] = [
 	{
 		title: 'Applied AI & Agents',
 		blurb: 'Building, evaluating, and securing agentic systems with frontier providers.',
-		count: '33',
+		count: '36',
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.9xndo7jyuyge',
 		items: [
 			{ name: 'Apply AI at Work', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/44285fef-e136-4766-8628-e85a531c63b4' },
 			{ name: 'Build with AI · OpenAI API', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/e75e79f4-dd60-4fe5-b343-1f637729df30#acc.b2jrkgnJ' },
-			{ name: 'AI capabilities and limitations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/opqee59tg4ss' },
+			{ name: 'AI Capabilities and Limitations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/opqee59tg4ss' },
 			{ name: 'Introduction to Subagents', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/pfasztqxqrgq' },
 			{ name: 'Evaluating AI Agents', provider: 'Arize AI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/a16e90eb-b395-41c3-b07c-b71ecc99051f' },
 			{ name: 'MCP: Build Rich-Context AI Apps', provider: 'Anthropic · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/8ef2f7c4-9d4f-4509-907b-ddbc507686df' },
@@ -400,7 +400,7 @@ export const certGroups: CertGroup[] = [
 	{
 		title: 'Data, Math & Computer Science',
 		blurb: 'Foundations from Rice, Stanford, Caltech, Duke, UC Berkeley, and more.',
-		count: '42',
+		count: '51',
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.32pk68z304mh',
 		items: [
@@ -412,7 +412,7 @@ export const certGroups: CertGroup[] = [
 			{ name: 'Learning from Data', provider: 'California Institute of Technology', url: 'https://verify.edx.org/cert/8a498f4c3dc74aff9cf03498a47c21f0' },
 			{ name: 'Data Analysis and Statistical Inference', provider: 'Duke University', url: 'https://coursera.org/verify/4PNFN9682C' },
 			{ name: 'Statistics: Descriptive, Probability, Inference', provider: 'UC Berkeley', url: 'https://verify.edx.org/cert/f875e4077df64715ba5a5f4309dddeb1' },
-			{ name: 'An Intro to Interactive Programming in Python', provider: 'Rice University', url: 'https://coursera.org/verify/P6A3YSGBD9' },
+			{ name: 'Interactive Programming in Python', provider: 'Rice University', url: 'https://coursera.org/verify/P6A3YSGBD9' },
 			{ name: 'In-Memory Data Management', provider: 'Hasso Plattner Institut', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHX05za1puMjRkTGM/view?usp=sharing&resourcekey=0-zfixrn4IMPMDNSv2w5gaKQ' },
 			{ name: 'Linear and Discrete Optimization', provider: 'EPFL', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHSXg4RVJMTnR1dEk/view?usp=sharing&resourcekey=0-vTYhem8Lk9PCB5xcedkkYw' },
 			{ name: 'Linear Algebra through CS Applications', provider: 'Brown University', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHRVBYdGU4b1BsaFE/view?usp=sharing&resourcekey=0-5WUeByqN5s-JK1ihAvBESw' },
@@ -421,7 +421,7 @@ export const certGroups: CertGroup[] = [
 	{
 		title: 'Economics, Finance & Management',
 		blurb: 'Wharton, Columbia, Yale, Bocconi, Michigan, MIT, and Stanford.',
-		count: '23',
+		count: '25',
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.71zthe4ex9if',
 		items: [
@@ -446,13 +446,13 @@ export const certGroups: CertGroup[] = [
 	},
 ];
 
-export type PublicationTopic = 'AI/ML' | 'DevOps' | 'PostgreSQL' | 'Web Development';
+export type PublicationTopic = 'AI/ML' | 'DevOps' | 'PostgreSQL' | 'Software Development';
 
 export const publicationTopics: PublicationTopic[] = [
 	'AI/ML',
 	'DevOps',
 	'PostgreSQL',
-	'Web Development',
+	'Software Development',
 ];
 
 export type Publication = {
@@ -473,7 +473,7 @@ export type Publication = {
 
 export const publications: Publication[] = [
 	{
-		title: 'Building a Customer Service Chatbot with GPT-3: A Step-by-Step Guide',
+		title: 'Building a Customer Service Chatbot with GPT: A Step-by-Step Guide',
 		url: 'https://www.sitepoint.com/premium/books/building-a-customer-service-chatbot-with-gpt-3-a-step-by-step-guide/',
 		date: 'Dec 1, 2022',
 		year: '2022',
@@ -627,17 +627,17 @@ export const publications: Publication[] = [
 		sort: 20230810,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
-		title: '10 Best Sorting Algorithms Explained',
+		title: 'Sorting Algorithms Explained',
 		url: 'https://www.sitepoint.com/best-sorting-algorithms/',
 		date: 'Apr 13, 2023',
 		year: '2023',
 		sort: 20230413,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: "What's the Difference between Flutter and React Native?",
@@ -647,7 +647,7 @@ export const publications: Publication[] = [
 		sort: 20230323,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'The Most Effective Programming Languages for Ethical Hacking',
@@ -657,7 +657,7 @@ export const publications: Publication[] = [
 		sort: 20221111,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'What Is Python and What Is It Used For?',
@@ -687,7 +687,7 @@ export const publications: Publication[] = [
 		sort: 20220830,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'A Side-by-Side Comparison of AWS, Google Cloud and Azure',
@@ -707,7 +707,7 @@ export const publications: Publication[] = [
 		sort: 20200728,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'Introduction to the Jamstack: Build Secure, High-Performance Sites',
@@ -717,7 +717,7 @@ export const publications: Publication[] = [
 		sort: 20200720,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'How to Migrate from WordPress to a Static Site Generator',
@@ -727,7 +727,7 @@ export const publications: Publication[] = [
 		sort: 20200806,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'How to Properly Organize Files in Your Codebase & Avoid Mayhem',
@@ -737,7 +737,7 @@ export const publications: Publication[] = [
 		sort: 20200220,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'Commit Changes to Your Codebase the Right Way',
@@ -747,7 +747,7 @@ export const publications: Publication[] = [
 		sort: 20200210,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'Deep Work Tips That Will Dramatically Boost Your Productivity',
@@ -757,7 +757,7 @@ export const publications: Publication[] = [
 		sort: 20170426,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'How to Prototype a Web App with Django and Vue.js',
@@ -767,7 +767,7 @@ export const publications: Publication[] = [
 		sort: 20200511,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 	{
 		title: 'Understanding Docker, Containers and Safer Software Delivery',
@@ -817,7 +817,7 @@ export const publications: Publication[] = [
 		sort: 20161108,
 		venue: 'SitePoint',
 		kind: 'Article',
-		topic: 'Web Development',
+		topic: 'Software Development',
 	},
 ];
 
