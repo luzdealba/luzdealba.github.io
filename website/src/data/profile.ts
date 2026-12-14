@@ -125,7 +125,7 @@ export const projects: Project[] = [
 		linkLabel: 'demo.anakotai.com',
 		location: 'Chiang Mai, Thailand',
 		featured: true,
-		year: '2025',
+		year: '2025–2026',
 	},
 	{
 		name: 'EdTech Connect',
@@ -384,7 +384,7 @@ export const certGroups: CertGroup[] = [
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.9xndo7jyuyge',
 		items: [
 			{ name: 'Apply AI at Work', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/44285fef-e136-4766-8628-e85a531c63b4' },
-			{ name: 'Build with AI · OpenAI API', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/e75e79f4-dd60-4fe5-b343-1f637729df30#acc.b2jrkgnJ' },
+			{ name: 'Build with AI · OpenAI API', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/e75e79f4-dd60-4fe5-b343-1f637729df30' },
 			{ name: 'AI Capabilities and Limitations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/opqee59tg4ss' },
 			{ name: 'Introduction to Subagents', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/pfasztqxqrgq' },
 			{ name: 'Evaluating AI Agents', provider: 'Arize AI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/a16e90eb-b395-41c3-b07c-b71ecc99051f' },
@@ -395,21 +395,21 @@ export const certGroups: CertGroup[] = [
 			{ name: 'AI Fluency: Framework & Foundations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/q759i3snuhco' },
 			{ name: 'ACP: Agent Communication Protocol', provider: 'IBM Research BeeAI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/f3d14f0a-ef6c-4261-ae41-d0dd7a7e3b53' },
 			{ name: 'Building AI Browser Agents', provider: 'AGI Inc. · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/638689bb-a6b6-4070-b8bf-b5a94442e044' },
-		],
-	},
-	{
-		title: 'Data, Math & Computer Science',
-		blurb: 'Foundations from Rice, Stanford, Caltech, Duke, UC Berkeley, and more.',
-		count: '51',
-		docAnchor:
-			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.32pk68z304mh',
-		items: [
 			{
 				name: 'Machine Learning',
 				provider: 'Stanford University',
 				url: 'https://drive.google.com/file/d/0BykIuP0J6kLHQURsS2RVMDhFZEU/view?resourcekey=0-aMkKB5GeLra8d14nYHBEbg',
 			},
 			{ name: 'Learning from Data', provider: 'California Institute of Technology', url: 'https://verify.edx.org/cert/8a498f4c3dc74aff9cf03498a47c21f0' },
+		],
+	},
+	{
+		title: 'Data, Math & Computer Science',
+		blurb: 'Foundations from Rice, Stanford, Caltech, Duke, UC Berkeley, and more.',
+		count: '50',
+		docAnchor:
+			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.32pk68z304mh',
+		items: [
 			{ name: 'Data Analysis and Statistical Inference', provider: 'Duke University', url: 'https://coursera.org/verify/4PNFN9682C' },
 			{ name: 'Statistics: Descriptive, Probability, Inference', provider: 'UC Berkeley', url: 'https://verify.edx.org/cert/f875e4077df64715ba5a5f4309dddeb1' },
 			{ name: 'Interactive Programming in Python', provider: 'Rice University', url: 'https://coursera.org/verify/P6A3YSGBD9' },
@@ -421,7 +421,7 @@ export const certGroups: CertGroup[] = [
 	{
 		title: 'Economics, Finance & Management',
 		blurb: 'Wharton, Columbia, Yale, Bocconi, Michigan, MIT, and Stanford.',
-		count: '25',
+		count: '26',
 		docAnchor:
 			'https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.71zthe4ex9if',
 		items: [
