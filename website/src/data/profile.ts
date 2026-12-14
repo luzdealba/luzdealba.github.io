@@ -21,7 +21,7 @@ export const profile = {
 	github: 'https://github.com/luzdealba',
 	instagram: 'https://instagram.com/emilianche',
 	photo: '/emiliano.webp',
-	availability: 'Open to remote work · fully remote since 2006, across US and EU hours',
+	availability: 'Open to work · remote-first since 2006, across US and EU hours',
 	location: 'Chiang Mai, Thailand (UTC+7)',
 };
 
@@ -43,7 +43,7 @@ export const stats = [
 export const practices = [
 	{
 		title: 'Evals before opinions',
-		body: 'I once spent weeks fine-tuning a model for a moderate gain, then watched a minor version bump erase it with two examples in the prompt. So model choices get measured now: paired A/B runs, LLM-as-a-judge rubrics, and a held-out set that stays boring on purpose.',
+		body: 'I once spent weeks fine-tuning a model for a moderate gain, then watched a minor version bump erase it with five examples in the prompt. So model choices get measured now: paired A/B runs, LLM-as-a-judge rubrics, and a held-out set that stays boring on purpose.',
 	},
 	{
 		title: 'A second family of models',
@@ -386,7 +386,7 @@ export const certGroups: CertGroup[] = [
 			{ name: 'Apply AI at Work', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/44285fef-e136-4766-8628-e85a531c63b4' },
 			{ name: 'Build with AI · OpenAI API', provider: 'OpenAI', url: 'https://oaiacademy.credential.net/e75e79f4-dd60-4fe5-b343-1f637729df30' },
 			{ name: 'AI Capabilities and Limitations', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/opqee59tg4ss' },
-			{ name: 'Introduction to Subagents', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/pfasztqxqrgq' },
+			{ name: 'Intro to Subagents', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/pfasztqxqrgq' },
 			{ name: 'Evaluating AI Agents', provider: 'Arize AI · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/a16e90eb-b395-41c3-b07c-b71ecc99051f' },
 			{ name: 'MCP: Build Rich-Context AI Apps', provider: 'Anthropic · DeepLearning.AI', url: 'https://learn.deeplearning.ai/accomplishments/8ef2f7c4-9d4f-4509-907b-ddbc507686df' },
 			{ name: 'Model Context Protocol: Advanced Topics', provider: 'Anthropic Academy', url: 'https://verify.skilljar.com/c/wvkacnsfzbef' },
@@ -413,7 +413,7 @@ export const certGroups: CertGroup[] = [
 			{ name: 'Data Analysis and Statistical Inference', provider: 'Duke University', url: 'https://coursera.org/verify/4PNFN9682C' },
 			{ name: 'Statistics: Descriptive, Probability, Inference', provider: 'UC Berkeley', url: 'https://verify.edx.org/cert/f875e4077df64715ba5a5f4309dddeb1' },
 			{ name: 'Interactive Programming in Python', provider: 'Rice University', url: 'https://coursera.org/verify/P6A3YSGBD9' },
-			{ name: 'In-Memory Data Management', provider: 'Hasso Plattner Institut', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHX05za1puMjRkTGM/view?usp=sharing&resourcekey=0-zfixrn4IMPMDNSv2w5gaKQ' },
+			{ name: 'In-Memory Data Management', provider: 'Hasso-Plattner-Institut', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHX05za1puMjRkTGM/view?usp=sharing&resourcekey=0-zfixrn4IMPMDNSv2w5gaKQ' },
 			{ name: 'Linear and Discrete Optimization', provider: 'EPFL', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHSXg4RVJMTnR1dEk/view?usp=sharing&resourcekey=0-vTYhem8Lk9PCB5xcedkkYw' },
 			{ name: 'Linear Algebra through CS Applications', provider: 'Brown University', url: 'https://drive.google.com/file/d/0BykIuP0J6kLHRVBYdGU4b1BsaFE/view?usp=sharing&resourcekey=0-5WUeByqN5s-JK1ihAvBESw' },
 		],
