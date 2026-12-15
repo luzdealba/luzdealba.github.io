@@ -39,7 +39,7 @@ export const pt: Translation = {
 		notes: 'Notas',
 		beyond: 'Além do trabalho',
 		beyondShort: 'Além',
-		resume: 'Currículo ↓',
+		resume: 'Currículo',
 		languageLabel: 'Idioma',
 	},
 	localeNames: {
