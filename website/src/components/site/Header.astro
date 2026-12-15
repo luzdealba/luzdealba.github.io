@@ -1,26 +1,32 @@
 ---
-import { profile, RESUME_PDF_URL } from '../../data/profile.ts';
+import { getContent } from '../../data/index.ts';
+import { profileIdentity, RESUME_PDF_URL, LOCALES } from '../../data/shared.ts';
+import { localeLang, type Locale, type PageKey } from '../../data/types.ts';
+import { localeUrl } from '../../i18n/routes.ts';
 
 interface Props {
+	locale: Locale;
+	page: PageKey;
 	current?: string;
 }
 
-const { current = '' } = Astro.props;
+const { locale, page, current = '' } = Astro.props;
+const copy = getContent(locale);
 
-const links = [
-	{ href: '/', label: 'Home', short: 'Home', key: 'home' },
-	{ href: '/projects', label: 'Projects', short: 'Projects', key: 'projects' },
-	{ href: '/certifications', label: 'Certifications', short: 'Certs', key: 'certifications' },
-	{ href: '/publications', label: 'Publications', short: 'Pubs', key: 'publications' },
-	{ href: '/notes', label: 'Notes', short: 'Notes', key: 'notes' },
-	{ href: '/#beyond', label: 'Beyond work', short: 'Beyond', key: 'beyond' },
+const links: { href: string; label: string; short: string; key: string }[] = [
+	{ href: localeUrl(locale, 'home'), label: copy.nav.home, short: copy.nav.home, key: 'home' },
+	{ href: localeUrl(locale, 'projects'), label: copy.nav.projects, short: copy.nav.projects, key: 'projects' },
+	{ href: localeUrl(locale, 'certifications'), label: copy.nav.certifications, short: copy.nav.certificationsShort, key: 'certifications' },
+	{ href: localeUrl(locale, 'publications'), label: copy.nav.publications, short: copy.nav.publicationsShort, key: 'publications' },
+	{ href: localeUrl(locale, 'notes'), label: copy.nav.notes, short: copy.nav.notes, key: 'notes' },
+	{ href: `${localeUrl(locale, 'home')}#beyond`, label: copy.nav.beyond, short: copy.nav.beyondShort, key: 'beyond' },
 ];
 ---
 
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">{copy.nav.skipToContent}</a>
 <header class="site-header no-print">
 	<div class="container inner">
-		<a class="brand" href="/">{profile.name}</a>
+		<a class="brand" href={localeUrl(locale, 'home')}>{profileIdentity.name}</a>
 		<nav>
 			{links.map((l) => (
 				<a
@@ -30,7 +36,19 @@ const links = [
 				><span class="label-full">{l.label}</span><span class="label-short">{l.short}</span></a>
 			))}
 		</nav>
-		<a class="btn btn-primary" href={RESUME_PDF_URL} download>Résumé ↓</a>
+		<nav class="langs" aria-label={copy.nav.languageLabel}>
+			{LOCALES.map((loc) => (
+				<a
+					class:list={[{ active: loc === locale }]}
+					href={localeUrl(loc, page)}
+					lang={localeLang[loc]}
+					hreflang={localeLang[loc]}
+					title={copy.localeNames[loc]}
+					aria-current={loc === locale ? 'true' : undefined}
+				>{loc.toUpperCase()}</a>
+			))}
+		</nav>
+		<a class="btn btn-primary" href={RESUME_PDF_URL} download>{copy.nav.resume}</a>
 	</div>
 </header>
 
@@ -100,6 +118,26 @@ const links = [
 		display: none;
 	}
 
+	.langs {
+		gap: 0.5rem;
+		margin-left: 0;
+		font-size: 0.78rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+	}
+
+	.langs a {
+		padding: 0.22rem 0.5rem;
+		border: 1px solid var(--rule);
+		border-radius: 999px;
+	}
+
+	.langs a.active {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: #fff;
+	}
+
 	.site-header .btn {
 		padding: 0.45rem 0.95rem;
 	}
@@ -118,6 +156,11 @@ const links = [
 			gap: 1rem;
 			overflow-x: auto;
 			padding-bottom: 0.1rem;
+		}
+		nav.langs {
+			order: 0;
+			width: auto;
+			overflow-x: visible;
 		}
 		.site-header .btn {
 			margin-left: auto;

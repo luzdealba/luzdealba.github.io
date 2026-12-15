@@ -1,0 +1,231 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { fillTemplate, getContent, getOrderedProjects } from '../../data/index.ts';
+import { PROJECTS_DOC_URL } from '../../data/shared.ts';
+import type { CategoryId, Locale } from '../../data/types.ts';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = getContent(locale);
+const orderedProjects = getOrderedProjects(locale);
+
+const categoryOrder: CategoryId[] = ['ventures', 'software', 'writing'];
+const categories = categoryOrder
+	.filter((c) => orderedProjects.some((p) => p.category === c))
+	.map((id) => ({ id, label: copy.categories[id] }));
+---
+
+<SiteLayout locale={locale} page="projects">
+	<main id="main" class="container">
+		<header class="page-head">
+			<p class="eyebrow">{copy.projectsPage.eyebrow}</p>
+			<h1>{copy.projectsPage.heading}</h1>
+			<p class="lede">{copy.projectsPage.lede}</p>
+			<a class="btn doc-link" href={PROJECTS_DOC_URL} target="_blank" rel="noopener">
+				{fillTemplate(copy.projectsPage.docLink, { count: orderedProjects.length })} ↗
+			</a>
+		</header>
+
+		<div class="filters no-print" role="group" aria-label={copy.projectsPage.filterLabel}>
+			<button class="filter active" type="button" data-filter="all" aria-pressed="true">{copy.projectsPage.all}</button>
+			{categories.map((c) => (
+				<button class="filter" type="button" data-filter={c.id} aria-pressed="false">{c.label}</button>
+			))}
+		</div>
+
+		<div class="grid">
+			{orderedProjects.map((p) => (
+				<article class="card" data-category={p.category}>
+					<div class="card-top">
+						<span class="tag" data-cat={p.category}>{p.categoryLabel}</span>
+						{p.year && <span class="year">{p.year}</span>}
+					</div>
+					<h3>{p.name}</h3>
+					<p class="meta">{p.role}{p.location && ` · ${p.location}`}</p>
+					<p class="outcome">{p.outcome}</p>
+					<div class="chips">
+						{p.tech.map((t) => <span class="chip">{t}</span>)}
+					</div>
+					<div class="card-links">
+						{p.resolvedLinks
+							? p.resolvedLinks.map((l) => (
+									<a class="card-link" href={l.url} target="_blank" rel="noopener">
+										{l.label} ↗
+									</a>
+								))
+							: p.url && (
+									<a class="card-link" href={p.url} target="_blank" rel="noopener">
+										{p.resolvedLinkLabel ?? copy.common.visit} ↗
+									</a>
+								)}
+					</div>
+				</article>
+			))}
+		</div>
+
+		<p class="empty" hidden>{copy.projectsPage.empty}</p>
+	</main>
+
+	<script>
+		const buttons = document.querySelectorAll<HTMLButtonElement>('.filter');
+		const cards = document.querySelectorAll<HTMLElement>('.card[data-category]');
+		const empty = document.querySelector<HTMLElement>('.empty');
+
+		buttons.forEach((btn) => {
+			btn.addEventListener('click', () => {
+				const filter = btn.dataset.filter;
+				buttons.forEach((b) => {
+					const on = b === btn;
+					b.classList.toggle('active', on);
+					b.setAttribute('aria-pressed', String(on));
+				});
+				let visible = 0;
+				cards.forEach((card) => {
+					const show = filter === 'all' || card.dataset.category === filter;
+					card.hidden = !show;
+					if (show) visible++;
+				});
+				if (empty) empty.hidden = visible > 0;
+			});
+		});
+	</script>
+</SiteLayout>
+
+<style>
+	main {
+		padding-block: clamp(2.5rem, 6vh, 4rem) 2rem;
+	}
+
+	.page-head {
+		max-width: 46rem;
+		margin-bottom: 2rem;
+	}
+
+	.doc-link {
+		margin-top: 1.5rem;
+	}
+
+	h1,
+	h2,
+	h3 {
+		font-family: Georgia, 'Times New Roman', serif;
+		font-weight: 600;
+	}
+
+	h1 {
+		font-size: clamp(2.2rem, 1.6rem + 3vw, 3.4rem);
+	}
+
+	.filters {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-bottom: 1.8rem;
+	}
+
+	.filter {
+		font: inherit;
+		font-size: 0.85rem;
+		font-weight: 600;
+		padding: 0.4rem 0.9rem;
+		border-radius: 999px;
+		border: 1px solid var(--rule);
+		background: var(--surface);
+		color: var(--muted);
+		cursor: pointer;
+	}
+
+	.filter:hover {
+		color: var(--fg);
+	}
+
+	.filter.active {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: #fff;
+	}
+
+	.grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+		gap: 1.1rem;
+	}
+
+	.card {
+		display: flex;
+		flex-direction: column;
+		background: var(--surface);
+		border: 1px solid var(--rule);
+		border-radius: var(--radius);
+		padding: 1.4rem;
+		box-shadow: var(--shadow);
+	}
+
+	.card[hidden] {
+		display: none;
+	}
+
+	.card-top {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-bottom: 0.9rem;
+	}
+
+	.tag {
+		font-size: 0.68rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--accent);
+		background: var(--accent-soft);
+		border-radius: 999px;
+		padding: 0.2rem 0.6rem;
+	}
+
+	.year {
+		font-size: 0.8rem;
+		color: var(--muted);
+	}
+
+	.card h3 {
+		margin-bottom: 0.1rem;
+	}
+
+	.meta {
+		color: var(--muted);
+		font-size: 0.85rem;
+		margin: 0 0 0.7rem;
+	}
+
+	.outcome {
+		font-size: 0.95rem;
+		margin: 0 0 1rem;
+	}
+
+	.card .chips {
+		margin-top: auto;
+	}
+
+	.card-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem;
+		margin-top: 1rem;
+	}
+
+	.card-link {
+		font-size: 0.85rem;
+		font-weight: 600;
+		text-decoration: none;
+	}
+
+	.empty {
+		text-align: center;
+		color: var(--muted);
+		padding: 3rem;
+	}
+</style>

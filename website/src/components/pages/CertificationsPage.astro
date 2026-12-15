@@ -1,0 +1,200 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { fillTemplate, getCertGroups, getContent } from '../../data/index.ts';
+import { CERTIFICATIONS_DOC_URL } from '../../data/shared.ts';
+import type { Locale } from '../../data/types.ts';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = getContent(locale);
+const certGroups = getCertGroups(locale);
+---
+
+<SiteLayout locale={locale} page="certifications" bodyClass="flush-footer">
+	<main id="main">
+		<div class="container">
+			<header class="page-head">
+				<p class="eyebrow">{copy.certificationsPage.eyebrow}</p>
+				<h1>{copy.certificationsPage.heading}</h1>
+				<p class="lede">{copy.certificationsPage.lede}</p>
+				<div class="summary">
+					<span><strong>80+</strong> {copy.certificationsPage.statCertificates}</span>
+					<span><strong>3</strong> {copy.certificationsPage.statDomains}</span>
+					<span><strong>30+</strong> {copy.certificationsPage.statInstitutions}</span>
+				</div>
+				<a class="btn hero-cta" href={CERTIFICATIONS_DOC_URL} target="_blank" rel="noopener">
+					{copy.certificationsPage.completeList} ↗
+				</a>
+			</header>
+		</div>
+
+		{certGroups.map((g, i) => (
+			<section class:list={['group', { band: i % 2 === 0 }]}>
+				<div class="container">
+					<div class="group-head">
+						<div>
+							<span class="index">{String(i + 1).padStart(2, '0')}</span>
+							<h2>{g.title}</h2>
+							<p class="muted">{g.blurb}</p>
+						</div>
+						<a class="badge-link" href={g.docAnchor} target="_blank" rel="noopener">
+							{fillTemplate(copy.certificationsPage.seeAllCertificates, { count: g.count })} ↗
+						</a>
+					</div>
+					<ul class="items">
+						{g.items.map((it) => (
+							<li>
+								<span class="name">
+									{it.runs
+										? it.runs.map((run) =>
+												run.url ? (
+													<a href={run.url} target="_blank" rel="noopener">{run.text}</a>
+												) : (
+													run.text
+												),
+											)
+										: it.url
+											? <a href={it.url} target="_blank" rel="noopener">{it.name}</a>
+											: it.name}
+								</span>
+								<span class="provider">{it.provider}</span>
+							</li>
+						))}
+					</ul>
+				</div>
+			</section>
+		))}
+	</main>
+</SiteLayout>
+
+<style>
+	.page-head {
+		max-width: 52rem;
+		padding-top: clamp(2.5rem, 6vh, 4rem);
+		margin-bottom: clamp(2rem, 5vh, 3rem);
+	}
+
+	h1,
+	h2 {
+		font-family: Georgia, 'Times New Roman', serif;
+		font-weight: 600;
+	}
+
+	h1 {
+		font-size: clamp(2.2rem, 1.6rem + 3vw, 3.4rem);
+	}
+
+	.summary {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.5rem;
+		margin-top: 1.8rem;
+		color: var(--muted);
+		font-size: 0.9rem;
+	}
+
+	.summary > span {
+		flex: 1 1 8rem;
+		text-align: center;
+	}
+
+	.summary strong {
+		display: block;
+		font-family: Georgia, 'Times New Roman', serif;
+		font-size: clamp(1.35rem, 1.1rem + 0.9vw, 1.8rem);
+		font-weight: 600;
+		color: var(--fg);
+	}
+
+	.hero-cta {
+		margin-top: 1.5rem;
+	}
+
+	.group {
+		padding-block: clamp(2.5rem, 6vh, 4rem);
+	}
+
+	.group.band {
+		background: var(--surface-2);
+		border-block: 1px solid var(--rule);
+	}
+
+	.group.band:last-child {
+		border-bottom: none;
+	}
+
+	.group-head {
+		display: flex;
+		align-items: start;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-bottom: 1.2rem;
+	}
+
+	.group-head h2 {
+		margin: 0.2rem 0 0.3rem;
+	}
+
+	.index {
+		font-size: 0.8rem;
+		font-weight: 700;
+		color: var(--accent);
+		letter-spacing: 0.1em;
+	}
+
+	.badge-link {
+		display: inline-block;
+		font-size: 0.75rem;
+		font-weight: 700;
+		color: var(--accent);
+		border: 1px solid var(--accent);
+		border-radius: 999px;
+		padding: 0.32rem 0.85rem;
+		text-decoration: none;
+		white-space: nowrap;
+		transition: background 0.15s ease, color 0.15s ease;
+	}
+
+	.badge-link:hover {
+		background: var(--accent);
+		color: #fff;
+	}
+
+	.items {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(22rem, 100%), 1fr));
+		gap: 0.1rem 2rem;
+	}
+
+	.items li {
+		display: block;
+		padding: 0.6rem 0;
+	}
+
+	.name {
+		display: block;
+		font-weight: 600;
+	}
+
+	.provider {
+		display: block;
+		color: var(--muted);
+		font-size: 0.82rem;
+		margin-top: 0.1rem;
+	}
+
+	@media (max-width: 720px) {
+		.items {
+			grid-template-columns: 1fr;
+		}
+		.group-head {
+			flex-direction: column;
+		}
+	}
+</style>

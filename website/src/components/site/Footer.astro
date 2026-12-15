@@ -1,12 +1,22 @@
 ---
-import { profile, languages, RESUME_PDF_URL } from '../../data/profile.ts';
+import { getContent, getLanguages } from '../../data/index.ts';
+import { profileIdentity, RESUME_PDF_URL } from '../../data/shared.ts';
+import type { Locale } from '../../data/types.ts';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = getContent(locale);
+const languages = getLanguages(locale);
 ---
 
 <footer class="footer no-print">
 	<div class="container inner">
 		<div class="pitch">
-			<h2>Reach out, I'm happy to talk.</h2>
-			<p class="where">{profile.location}</p>
+			<h2>{copy.footer.heading}</h2>
+			<p class="where">{copy.profile.location}</p>
 			<p class="langs">
 				{languages.map((l, i) => (
 					<span>{i > 0 && '· '}{l.name} <span class="level">({l.level})</span></span>
@@ -14,12 +24,12 @@ import { profile, languages, RESUME_PDF_URL } from '../../data/profile.ts';
 			</p>
 		</div>
 		<div class="cta">
-			<a class="btn btn-primary" href={`mailto:${profile.email}`}>Email</a>
-			<a class="btn" href={profile.whatsapp} target="_blank" rel="noopener">WhatsApp</a>
-			<a class="btn" href={profile.linkedin} target="_blank" rel="noopener">LinkedIn</a>
-			<a class="btn" href={profile.github} target="_blank" rel="noopener">GitHub</a>
-			<a class="btn" href={profile.instagram} target="_blank" rel="noopener">Instagram</a>
-			<a class="btn" href={RESUME_PDF_URL} download>Résumé (PDF)</a>
+			<a class="btn btn-primary" href={`mailto:${profileIdentity.email}`}>{copy.footer.email}</a>
+			<a class="btn" href={profileIdentity.whatsapp} target="_blank" rel="noopener">WhatsApp</a>
+			<a class="btn" href={profileIdentity.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+			<a class="btn" href={profileIdentity.github} target="_blank" rel="noopener">GitHub</a>
+			<a class="btn" href={profileIdentity.instagram} target="_blank" rel="noopener">Instagram</a>
+			<a class="btn" href={RESUME_PDF_URL} download>{copy.footer.resumePdf}</a>
 		</div>
 	</div>
 </footer>

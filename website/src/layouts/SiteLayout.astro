@@ -1,0 +1,43 @@
+---
+import Header from '../components/site/Header.astro';
+import Footer from '../components/site/Footer.astro';
+import '../styles/site.css';
+import { getContent } from '../data/index.ts';
+import { LOCALES } from '../data/shared.ts';
+import { localeLang, type Locale, type PageKey } from '../data/types.ts';
+import { localeAbsoluteUrl } from '../i18n/routes.ts';
+
+interface Props {
+	locale: Locale;
+	page: PageKey;
+	bodyClass?: string;
+}
+
+const { locale, page, bodyClass } = Astro.props;
+const copy = getContent(locale);
+const meta = copy.meta[page];
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const alternates = LOCALES.map((loc) => ({
+	hreflang: localeLang[loc],
+	href: localeAbsoluteUrl(loc, page),
+}));
+const xDefault = localeAbsoluteUrl('en', page);
+---
+
+<html lang={localeLang[locale]}>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content={meta.description} />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="canonical" href={canonical} />
+		{alternates.map((alt) => <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />)}
+		<link rel="alternate" hreflang="x-default" href={xDefault} />
+		<title>{meta.title}</title>
+	</head>
+	<body class:list={['site', bodyClass]}>
+		<Header locale={locale} page={page} current={page} />
+		<slot />
+		<Footer locale={locale} />
+	</body>
+</html>

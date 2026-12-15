@@ -1,0 +1,85 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { getContent, getNotes } from '../../data/index.ts';
+import type { Locale } from '../../data/types.ts';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = getContent(locale);
+const notes = getNotes(locale);
+---
+
+<SiteLayout locale={locale} page="notes">
+	<main id="main" class="container">
+		<header class="page-head">
+			<p class="eyebrow">{copy.notesPage.eyebrow}</p>
+			<h1>{copy.notesPage.heading}</h1>
+			<p class="lede">{copy.notesPage.lede}</p>
+		</header>
+
+		{notes.map((n) => (
+			<article class="note">
+				<h2>{n.title}</h2>
+				<p>{n.paragraphs[0]}</p>
+				<p class="wrong">
+					<strong>{copy.notesPage.whatIGotWrong}</strong> {n.paragraphs[1]}
+				</p>
+				<p>{n.paragraphs[2]}</p>
+			</article>
+		))}
+	</main>
+</SiteLayout>
+
+<style>
+	main {
+		padding-block: clamp(2.5rem, 6vh, 4rem) 2rem;
+	}
+
+	.page-head {
+		max-width: 44rem;
+		margin-bottom: clamp(2rem, 5vh, 3rem);
+	}
+
+	h1,
+	h2 {
+		font-family: Georgia, 'Times New Roman', serif;
+		font-weight: 600;
+	}
+
+	h1 {
+		font-size: clamp(2.2rem, 1.6rem + 3vw, 3.4rem);
+	}
+
+	.note {
+		max-width: 42rem;
+		padding-block: 1.8rem;
+		border-top: 1px solid var(--rule);
+	}
+
+	.note:first-of-type {
+		border-top: none;
+		padding-top: 0;
+	}
+
+	.note h2 {
+		font-size: clamp(1.35rem, 1.15rem + 0.9vw, 1.75rem);
+		margin-bottom: 0.8rem;
+	}
+
+	.note p {
+		margin: 0 0 0.9rem;
+	}
+
+	.wrong {
+		border-left: 3px solid var(--accent);
+		padding-left: 1rem;
+		color: var(--muted);
+	}
+
+	.wrong strong {
+		color: var(--fg);
+	}
+</style>

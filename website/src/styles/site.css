@@ -166,32 +166,37 @@ p {
 	display: none;
 }
 
-.site [data-category='Ventures & Leadership'] {
+.site [data-category='ventures'] {
 	--cat: #9c3b20;
 	--cat-soft: #f0e2da;
 }
 
-.site [data-category='Technical Writing'] {
+.site [data-category='writing'] {
 	--cat: #2f6f8f;
 	--cat-soft: #dcebf1;
 }
 
-.site [data-category='Software Development'] {
+.site [data-category='software'] {
 	--cat: #6a5a8f;
 	--cat-soft: #e9e4f3;
 }
 
-.site [data-category='AI/ML'] {
+.site [data-category='ai-ml'] {
 	--cat: #9c3b20;
 	--cat-soft: #f0e2da;
 }
 
-.site [data-category='DevOps'] {
+.site [data-category='devops'] {
 	--cat: #2f6f8f;
 	--cat-soft: #dcebf1;
 }
 
-.site [data-category='PostgreSQL'] {
+.site [data-category='postgresql'] {
+	--cat: #6a5a8f;
+	--cat-soft: #e9e4f3;
+}
+
+.site [data-category='software-development'] {
 	--cat: #6a5a8f;
 	--cat-soft: #e9e4f3;
 }

@@ -1,0 +1,34 @@
+# Build + i18n verification for proposed changes.
+# Deployment stays in static.yml, restricted to pushes to main.
+name: CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12.16.1
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: website/pnpm-lock.yaml
+      - name: Install dependencies
+        working-directory: website
+        run: pnpm install --frozen-lockfile
+      - name: Build with Astro
+        working-directory: website
+        run: pnpm run build
+      - name: Verify localized output
+        working-directory: website
+        run: pnpm run test

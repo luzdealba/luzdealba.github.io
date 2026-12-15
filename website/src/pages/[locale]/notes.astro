@@ -1,0 +1,12 @@
+---
+import NotesPage from '../../components/pages/NotesPage.astro';
+import { NON_DEFAULT_LOCALES } from '../../data/shared.ts';
+import type { Locale } from '../../data/types.ts';
+
+export const getStaticPaths = () =>
+	NON_DEFAULT_LOCALES.map((locale) => ({ params: { locale }, props: { locale } }));
+
+const { locale } = Astro.props as { locale: Locale };
+---
+
+<NotesPage locale={locale} />
