@@ -336,7 +336,7 @@ export const projects: ProjectShared[] = [
 			"Python",
 			"Full-text search"
 		],
-		"year": "2016–2018",
+		"year": "2016–2017",
 		"url": "https://web.archive.org/web/20230127172534/https://www.compose.com/articles/mastering-postgresql-tools-full-text-search-and-phrase-search/"
 	},
 	{
@@ -539,7 +539,7 @@ export const publications: PublicationShared[] = [
 	},
 	{
 		"id": "building-ohlc-data-in-postgresql",
-		"title": "Building OHLC Data in PostgreSQL",
+		"title": "Building OHLC Data",
 		"url": "https://web.archive.org/web/20190723011900/https://compose.com/articles/building-ohlc-data-in-postgresql/",
 		"year": "2016",
 		"sort": 20161130,
@@ -659,7 +659,7 @@ export const publications: PublicationShared[] = [
 	},
 	{
 		"id": "introduction-to-the-jamstack-build-secure-high-performance-sites",
-		"title": "Introduction to the Jamstack: Build Secure, High-Performance Sites",
+		"title": "Intro to the Jamstack: Build Secure, High-Performance Sites",
 		"url": "https://www.sitepoint.com/learn-jamstack/",
 		"year": "2020",
 		"sort": 20200720,
@@ -792,7 +792,7 @@ export interface CertGroupShared {
 export const certGroups: CertGroupShared[] = [
 	{
 		"id": "applied-ai",
-		"count": "36",
+		"count": "40",
 		"docAnchor": "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.9xndo7jyuyge",
 		"items": [
 			{
@@ -836,9 +836,9 @@ export const certGroups: CertGroupShared[] = [
 				"url": "https://learn.deeplearning.ai/accomplishments/0855c184-5738-48ba-8499-72ad890cfa33"
 			},
 			{
-				"name": "Multi AI Agent Systems",
+				"name": "Multi-AI Agent Systems",
 				"provider": "CrewAI · DeepLearning.AI",
-				"url": "https://drive.google.com/file/d/1qnQBjKjak5kcdTAPz78MTXKSkvCrl5y9/view?resourcekey=0-aMkKB5GeLra8d14nYHBEbg"
+				"url": "https://drive.google.com/file/d/1qnQBjKjak5kcdTAPz78MTXKSkvCrl5y9/view"
 			},
 			{
 				"name": "AI Fluency: Framework & Foundations",
@@ -906,7 +906,7 @@ export const certGroups: CertGroupShared[] = [
 	},
 	{
 		"id": "econ-finance-management",
-		"count": "26",
+		"count": "29",
 		"docAnchor": "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.71zthe4ex9if",
 		"items": [
 			{

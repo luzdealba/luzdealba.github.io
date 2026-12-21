@@ -172,7 +172,7 @@ export const pt: Translation = {
 		dalo: {
 			role: 'Proprietário / CTO',
 			outcome:
-				'Quem aprende idiomas no Sudeste Asiático tinha apps medíocres, quando tinha algum. Construímos um que continua funcionando offline, e mais de 600 pessoas aprenderam milhares de palavras nele. Uma equipe de seis, uma migração de Firestore para SQLite e Azure Blob Storage atrás de uma única API de Functions mesclada, pacotes de lições verificados por checksum e um webhook que honra pedidos de exclusão do GDPR. Sem product-market fit: é gratuito.',
+				'Quem aprende idiomas no Sudeste Asiático tinha apps medíocres, quando tinha algum. Construímos um que continua funcionando offline, e mais de 600 pessoas aprenderam milhares de palavras nele. Uma equipe de seis, uma migração de Firestore para SQLite e Azure Blob Storage atrás de uma única API de Functions mesclada, pacotes de lições verificados por checksum e a limpeza automatizada de contas do GDPR a partir do gatilho userDelete. Sem product-market fit: é gratuito.',
 			location: 'Chiang Mai, Tailândia',
 		},
 		schooly: {

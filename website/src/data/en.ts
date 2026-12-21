@@ -172,7 +172,7 @@ export const en: Translation = {
 		dalo: {
 			role: 'Owner / CTO',
 			outcome:
-				'Language learners in Southeast Asia had subpar apps, if any. We built one that keeps working offline, and 600+ people have learned thousands of words on it. A team of six, a move from Firestore to SQLite and Azure Blob storage behind a single merged Functions API, checksum-verified lesson packs, and a webhook that honors GDPR deletion requests. No product-market fit: it is free.',
+				'Language learners in Southeast Asia had subpar apps, if any. We built one that keeps working offline, and 600+ people have learned thousands of words on it. A team of six, a move from Firestore to SQLite and Azure Blob storage behind a single merged Functions API, checksum-verified lesson packs, and automated GDPR account-deletion cleanup from the userDelete trigger. No product-market fit: it is free.',
 			location: 'Chiang Mai, Thailand',
 		},
 		schooly: {
