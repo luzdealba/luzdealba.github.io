@@ -74,23 +74,75 @@ const categories = categoryOrder
 		const cards = document.querySelectorAll<HTMLElement>('.card[data-category]');
 		const empty = document.querySelector<HTMLElement>('.empty');
 
+		function applyFilter(filter: string) {
+			buttons.forEach((b) => {
+				const on = b.dataset.filter === filter;
+				b.classList.toggle('active', on);
+				b.setAttribute('aria-pressed', String(on));
+			});
+			let visible = 0;
+			cards.forEach((card) => {
+				const show = filter === 'all' || card.dataset.category === filter;
+				card.hidden = !show;
+				if (show) visible++;
+			});
+			if (empty) empty.hidden = visible > 0;
+		}
+
+		type FilterState = { filter?: string };
+
+		function isFilter(value: string | undefined): value is string {
+			return !!value && Array.from(buttons).some((b) => b.dataset.filter === value);
+		}
+
+		function filterFromHash(): string | undefined {
+			const raw = location.hash.slice(1);
+			if (raw === '') return 'all';
+			try {
+				const decoded = decodeURIComponent(raw);
+				return isFilter(decoded) ? decoded : undefined;
+			} catch {
+				return undefined;
+			}
+		}
+
+		function activeFilter(): string {
+			return document.querySelector<HTMLButtonElement>('.filter.active')?.dataset.filter ?? 'all';
+		}
+
+		// Unrelated anchors (e.g. the #main skip link) leave the filter
+		// untouched, and the history entry is stamped so Back/Forward
+		// restores whatever was visible.
+		function syncFromLocation() {
+			const fromState = (history.state as FilterState | null)?.filter;
+			const shown = filterFromHash() ?? (isFilter(fromState) ? fromState : activeFilter());
+			applyFilter(shown);
+			if ((history.state as FilterState | null)?.filter !== shown) {
+				history.replaceState({ filter: shown }, '');
+			}
+		}
+
 		buttons.forEach((btn) => {
 			btn.addEventListener('click', () => {
-				const filter = btn.dataset.filter;
-				buttons.forEach((b) => {
-					const on = b === btn;
-					b.classList.toggle('active', on);
-					b.setAttribute('aria-pressed', String(on));
-				});
-				let visible = 0;
-				cards.forEach((card) => {
-					const show = filter === 'all' || card.dataset.category === filter;
-					card.hidden = !show;
-					if (show) visible++;
-				});
-				if (empty) empty.hidden = visible > 0;
+				const filter = btn.dataset.filter ?? 'all';
+				applyFilter(filter);
+				const url = filter === 'all' ? location.pathname + location.search : `#${filter}`;
+				if (location.href !== new URL(url, location.href).href) {
+					history.pushState({ filter }, '', url);
+				} else {
+					history.replaceState({ filter }, '');
+				}
 			});
 		});
+
+		window.addEventListener('hashchange', syncFromLocation);
+		window.addEventListener('popstate', (event) => {
+			const fromState = (event.state as FilterState | null)?.filter;
+			const filter = isFilter(fromState) ? fromState : (filterFromHash() ?? activeFilter());
+			applyFilter(filter);
+			history.replaceState({ filter }, '');
+		});
+		syncFromLocation();
 	</script>
 </SiteLayout>
 
