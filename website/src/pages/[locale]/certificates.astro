@@ -1,5 +1,5 @@
 ---
-import CertificationsPage from '../../components/pages/CertificationsPage.astro';
+import CertificatesPage from '../../components/pages/CertificatesPage.astro';
 import { NON_DEFAULT_LOCALES } from '../../data/shared.ts';
 import type { Locale } from '../../data/types.ts';
 
@@ -9,4 +9,4 @@ export const getStaticPaths = () =>
 const { locale } = Astro.props as { locale: Locale };
 ---
 
-<CertificationsPage locale={locale} />
+<CertificatesPage locale={locale} />

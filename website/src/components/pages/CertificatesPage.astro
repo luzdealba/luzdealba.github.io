@@ -1,7 +1,7 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { fillTemplate, getCertGroups, getContent } from '../../data/index.ts';
-import { CERTIFICATIONS_DOC_URL } from '../../data/shared.ts';
+import { CERTIFICATES_DOC_URL } from '../../data/shared.ts';
 import type { Locale } from '../../data/types.ts';
 
 interface Props {
@@ -13,20 +13,20 @@ const copy = getContent(locale);
 const certGroups = getCertGroups(locale);
 ---
 
-<SiteLayout locale={locale} page="certifications" bodyClass="flush-footer">
+<SiteLayout locale={locale} page="certificates" bodyClass="flush-footer">
 	<main id="main">
 		<div class="container">
 			<header class="page-head">
-				<p class="eyebrow">{copy.certificationsPage.eyebrow}</p>
-				<h1>{copy.certificationsPage.heading}</h1>
-				<p class="lede">{copy.certificationsPage.lede}</p>
+				<p class="eyebrow">{copy.certificatesPage.eyebrow}</p>
+				<h1>{copy.certificatesPage.heading}</h1>
+				<p class="lede">{copy.certificatesPage.lede}</p>
 				<div class="summary">
-					<span><strong>80+</strong> {copy.certificationsPage.statCertificates}</span>
-					<span><strong>3</strong> {copy.certificationsPage.statDomains}</span>
-					<span><strong>30+</strong> {copy.certificationsPage.statInstitutions}</span>
+					<span><strong>80+</strong> {copy.certificatesPage.statCertificates}</span>
+					<span><strong>3</strong> {copy.certificatesPage.statDomains}</span>
+					<span><strong>30+</strong> {copy.certificatesPage.statInstitutions}</span>
 				</div>
-				<a class="btn hero-cta" href={CERTIFICATIONS_DOC_URL} target="_blank" rel="noopener">
-					{copy.certificationsPage.completeList} ↗
+				<a class="btn hero-cta" href={CERTIFICATES_DOC_URL} target="_blank" rel="noopener">
+					{copy.certificatesPage.completeList} ↗
 				</a>
 			</header>
 		</div>
@@ -41,7 +41,7 @@ const certGroups = getCertGroups(locale);
 							<p class="muted">{g.blurb}</p>
 						</div>
 						<a class="badge-link" href={g.docAnchor} target="_blank" rel="noopener">
-							{fillTemplate(copy.certificationsPage.seeAllCertificates, { count: g.count })} ↗
+							{fillTemplate(copy.certificatesPage.seeAllCertificates, { count: g.count })} ↗
 						</a>
 					</div>
 					<ul class="items">

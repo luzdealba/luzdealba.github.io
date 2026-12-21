@@ -5,17 +5,17 @@ export const en: Translation = {
 		home: {
 			title: 'Emiliano Bazaes, Fractional CTO',
 			description:
-				'Emiliano Bazaes, fractional CTO and senior software engineer. Agentic loops, evals, and harness engineering, plus portfolio, projects, publications, and certifications.',
+				'Emiliano Bazaes, fractional CTO and senior software engineer. Agentic loops, evals, and harness engineering, plus portfolio, projects, publications, and certificates.',
 		},
 		projects: {
 			title: 'Projects, Emiliano Bazaes',
 			description:
 				'Projects by Emiliano Bazaes: ventures, systems, and technical writing across two decades of shipping software.',
 		},
-		certifications: {
-			title: 'Certifications & Training, Emiliano Bazaes',
+		certificates: {
+			title: 'Certificates & Training, Emiliano Bazaes',
 			description:
-				'Certifications and training by Emiliano Bazaes: 80+ verified courses in AI agents, data, computer science, finance, and management.',
+				'Certificates and training by Emiliano Bazaes: 80+ verified courses in AI agents, data, computer science, finance, and management.',
 		},
 		publications: {
 			title: 'Selected Publications, Emiliano Bazaes',
@@ -32,8 +32,8 @@ export const en: Translation = {
 		skipToContent: 'Skip to content',
 		home: 'Home',
 		projects: 'Projects',
-		certifications: 'Certifications',
-		certificationsShort: 'Certs',
+		certificates: 'Certificates',
+		certificatesShort: 'Certs',
 		publications: 'Publications',
 		publicationsShort: 'Pubs',
 		notes: 'Notes',
@@ -269,9 +269,9 @@ export const en: Translation = {
 		software: 'Software Development',
 		writing: 'Technical Writing',
 	},
-	certificationsPage: {
+	certificatesPage: {
 		eyebrow: 'Continuous learning',
-		heading: 'Certifications & Training',
+		heading: 'Certificates & Training',
 		lede: '80+ verified courses across AI agent engineering, data and computer science, and the economics of building companies; from Anthropic and OpenAI to Stanford, Caltech, Yale, and Wharton.',
 		statCertificates: 'certificates',
 		statDomains: 'domains',

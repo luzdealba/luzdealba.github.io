@@ -3,7 +3,7 @@ import type { BeyondId, CategoryId, CertGroupId, KindId, Locale, NoteId, Practic
 export const RESUME_PDF_URL = '/Emiliano-Bazaes-resume.pdf';
 export const PROJECTS_DOC_URL = "https://docs.google.com/document/d/1RMQwA8YTadTe7DuLFe25bnoeI7xeigs_h2gHQKlmHyQ/edit";
 export const PUBLICATIONS_DOC_URL = "https://docs.google.com/document/d/1US4yO85ER5_zoy3yLMBhDIy8XTP2Ay8uSH7WSWI5wpE/edit";
-export const CERTIFICATIONS_DOC_URL = "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit";
+export const CERTIFICATES_DOC_URL = "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit";
 export const VIDEO_ID = "t4O3pI8V49w";
 
 export const LOCALES: Locale[] = ['en', 'es', 'pt'];

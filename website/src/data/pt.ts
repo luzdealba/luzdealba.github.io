@@ -5,17 +5,17 @@ export const pt: Translation = {
 		home: {
 			title: 'Emiliano Bazaes, CTO fracionário',
 			description:
-				'Emiliano Bazaes, CTO fracionário e engenheiro de software sênior. Loops agênticos, evals e engenharia de harnesses, além de portfólio, projetos, publicações e certificações.',
+				'Emiliano Bazaes, CTO fracionário e engenheiro de software sênior. Loops agênticos, evals e engenharia de harnesses, além de portfólio, projetos, publicações e certificados.',
 		},
 		projects: {
 			title: 'Projetos, Emiliano Bazaes',
 			description:
 				'Projetos de Emiliano Bazaes: empreendimentos, sistemas e escrita técnica ao longo de duas décadas lançando software.',
 		},
-		certifications: {
-			title: 'Certificações e formação, Emiliano Bazaes',
+		certificates: {
+			title: 'Certificados e formação, Emiliano Bazaes',
 			description:
-				'Certificações e formação de Emiliano Bazaes: mais de 80 cursos verificados em agentes de IA, dados, ciência da computação, finanças e gestão.',
+				'Certificados e formação de Emiliano Bazaes: mais de 80 cursos verificados em agentes de IA, dados, ciência da computação, finanças e gestão.',
 		},
 		publications: {
 			title: 'Publicações selecionadas, Emiliano Bazaes',
@@ -32,8 +32,8 @@ export const pt: Translation = {
 		skipToContent: 'Pular para o conteúdo',
 		home: 'Início',
 		projects: 'Projetos',
-		certifications: 'Certificações',
-		certificationsShort: 'Certif.',
+		certificates: 'Certificados',
+		certificatesShort: 'Certif.',
 		publications: 'Publicações',
 		publicationsShort: 'Public.',
 		notes: 'Notas',
@@ -270,9 +270,9 @@ export const pt: Translation = {
 		software: 'Desenvolvimento de software',
 		writing: 'Escrita técnica',
 	},
-	certificationsPage: {
+	certificatesPage: {
 		eyebrow: 'Aprendizado contínuo',
-		heading: 'Certificações e formação',
+		heading: 'Certificados e formação',
 		lede: 'Mais de 80 cursos verificados em engenharia de agentes de IA, dados e ciência da computação, e na economia de construir empresas; de Anthropic e OpenAI a Stanford, Caltech, Yale e Wharton.',
 		statCertificates: 'certificados',
 		statDomains: 'domínios',

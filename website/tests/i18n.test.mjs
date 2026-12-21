@@ -9,7 +9,7 @@ const ORIGIN = 'https://luzdealba.github.io';
 const pages = [
 	{ key: 'home', path: '' },
 	{ key: 'projects', path: 'projects' },
-	{ key: 'certifications', path: 'certifications' },
+	{ key: 'certificates', path: 'certificates' },
 	{ key: 'publications', path: 'publications' },
 	{ key: 'notes', path: 'notes' },
 ];

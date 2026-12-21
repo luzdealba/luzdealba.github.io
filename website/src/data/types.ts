@@ -1,6 +1,6 @@
 export type Locale = 'en' | 'es' | 'pt';
 
-export type PageKey = 'home' | 'projects' | 'certifications' | 'publications' | 'notes';
+export type PageKey = 'home' | 'projects' | 'certificates' | 'publications' | 'notes';
 
 /** BCP-47 tag rendered in <html lang> per route locale. */
 export const localeLang: Record<Locale, string> = {
@@ -12,7 +12,7 @@ export const localeLang: Record<Locale, string> = {
 export const pageSlug: Record<PageKey, string> = {
 	home: '',
 	projects: 'projects',
-	certifications: 'certifications',
+	certificates: 'certificates',
 	publications: 'publications',
 	notes: 'notes',
 };
@@ -76,8 +76,8 @@ export interface Translation {
 		skipToContent: string;
 		home: string;
 		projects: string;
-		certifications: string;
-		certificationsShort: string;
+		certificates: string;
+		certificatesShort: string;
 		publications: string;
 		publicationsShort: string;
 		notes: string;
@@ -144,7 +144,7 @@ export interface Translation {
 	};
 	projects: Record<ProjectCopyId, ProjectCopy>;
 	categories: Record<CategoryId, string>;
-	certificationsPage: {
+	certificatesPage: {
 		eyebrow: string;
 		heading: string;
 		lede: string;

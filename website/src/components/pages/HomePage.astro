@@ -143,11 +143,11 @@ const beyond = getBeyond(locale);
 						<p class="eyebrow">{copy.home.credentialsEyebrow}</p>
 						<h2>{copy.home.credentialsHeading}</h2>
 					</div>
-					<a class="btn" href={localeUrl(locale, 'certifications')}>{copy.home.seeAll}</a>
+					<a class="btn" href={localeUrl(locale, 'certificates')}>{copy.home.seeAll}</a>
 				</div>
 				<div class="cert-row">
 					{certGroups.map((g) => (
-						<a class="cert-card" href={localeUrl(locale, 'certifications')}>
+						<a class="cert-card" href={localeUrl(locale, 'certificates')}>
 							<span class="badge">{fillTemplate(copy.home.certificatesCount, { count: g.count })}</span>
 							<h3>{g.title}</h3>
 							<p class="muted">{g.blurb}</p>

@@ -5,17 +5,17 @@ export const es: Translation = {
 		home: {
 			title: 'Emiliano Bazaes, CTO fraccional',
 			description:
-				'Emiliano Bazaes, CTO fraccional e ingeniero de software sénior. Bucles agénticos, evaluaciones e ingeniería de harnesses, además de portafolio, proyectos, publicaciones y certificaciones.',
+				'Emiliano Bazaes, CTO fraccional e ingeniero de software sénior. Bucles agénticos, evaluaciones e ingeniería de harnesses, además de portafolio, proyectos, publicaciones y certificados.',
 		},
 		projects: {
 			title: 'Proyectos, Emiliano Bazaes',
 			description:
 				'Proyectos de Emiliano Bazaes: emprendimientos, sistemas y escritura técnica a lo largo de dos décadas creando software.',
 		},
-		certifications: {
-			title: 'Certificaciones y formación, Emiliano Bazaes',
+		certificates: {
+			title: 'Certificados y formación, Emiliano Bazaes',
 			description:
-				'Certificaciones y formación de Emiliano Bazaes: más de 80 cursos verificados en agentes de IA, datos, informática, finanzas y gestión.',
+				'Certificados y formación de Emiliano Bazaes: más de 80 cursos verificados en agentes de IA, datos, informática, finanzas y gestión.',
 		},
 		publications: {
 			title: 'Publicaciones destacadas, Emiliano Bazaes',
@@ -32,8 +32,8 @@ export const es: Translation = {
 		skipToContent: 'Saltar al contenido',
 		home: 'Inicio',
 		projects: 'Proyectos',
-		certifications: 'Certificaciones',
-		certificationsShort: 'Certif.',
+		certificates: 'Certificados',
+		certificatesShort: 'Certif.',
 		publications: 'Publicaciones',
 		publicationsShort: 'Publ.',
 		notes: 'Notas',
@@ -272,9 +272,9 @@ export const es: Translation = {
 		software: 'Desarrollo de software',
 		writing: 'Escritura técnica',
 	},
-	certificationsPage: {
+	certificatesPage: {
 		eyebrow: 'Aprendizaje continuo',
-		heading: 'Certificaciones y formación',
+		heading: 'Certificados y formación',
 		lede: 'Más de 80 cursos verificados en ingeniería de agentes de IA, datos e informática, y en la economía de construir empresas; desde Anthropic y OpenAI hasta Stanford, Caltech, Yale y Wharton.',
 		statCertificates: 'certificados',
 		statDomains: 'dominios',
