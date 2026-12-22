@@ -59,8 +59,8 @@ export const es: Translation = {
 	},
 	profile: {
 		greeting: 'Soy Emiliano',
-		role: 'Ingeniero de software sénior · Bucles de IA · QA',
-		tagline: 'Someto a prueba los bucles agénticos con evaluaciones e ingeniería de harnesses.',
+		role: 'CTO fraccional · Bucles de IA · QA',
+		tagline: 'Dirijo bucles agénticos con evaluaciones e ingeniería de harnesses,',
 		availability: 'Abierto a trabajar · remoto desde 2006, en horarios de EE. UU. y Europa',
 		location: 'Chiang Mai, Tailandia (UTC+7)',
 	},
@@ -94,7 +94,7 @@ export const es: Translation = {
 	],
 	home: {
 		ledeRest:
-			'Construí y lideré la ingeniería de productos respaldados por capital de riesgo de principio a fin. Entregué DevOps de alta disponibilidad y sistemas que funcionan solos.',
+			'entrego infraestructura de alta disponibilidad y sistemas que funcionan solos, y lidero equipos de startups de cerca desde el boceto hasta los clientes que pagan.',
 		watchIntro: '▶ Ver la presentación',
 		downloadResume: 'Descargar currículum',
 		email: 'Correo',

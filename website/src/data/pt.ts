@@ -59,8 +59,8 @@ export const pt: Translation = {
 	},
 	profile: {
 		greeting: 'Sou o Emiliano',
-		role: 'Engenheiro de software sênior · Loops de IA · QA',
-		tagline: 'Testo loops agênticos sob estresse com evals e engenharia de harnesses.',
+		role: 'CTO fracionário · Loops de IA · QA',
+		tagline: 'Conduzo loops agênticos com evals e engenharia de harnesses,',
 		availability: 'Aberto a trabalho · remoto desde 2006, nos horários dos EUA e da Europa',
 		location: 'Chiang Mai, Tailândia (UTC+7)',
 	},
@@ -94,7 +94,7 @@ export const pt: Translation = {
 	],
 	home: {
 		ledeRest:
-			'Construí e liderei a engenharia de produtos com investimento de risco de ponta a ponta. Entreguei DevOps de alta disponibilidade e sistemas que rodam sozinhos.',
+			'entrego infraestrutura de alta disponibilidade e sistemas que rodam sozinhos, e lidero equipes de startups com as mãos no código, do esboço aos clientes pagantes.',
 		watchIntro: '▶ Assistir à intro',
 		downloadResume: 'Baixar currículo',
 		email: 'E-mail',

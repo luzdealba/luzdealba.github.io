@@ -59,8 +59,8 @@ export const en: Translation = {
 	},
 	profile: {
 		greeting: "I'm Emiliano",
-		role: 'Senior Software Engineer · AI Loops · QA',
-		tagline: 'I stress-test agentic loops with evals and harness engineering.',
+		role: 'Fractional CTO · AI Loops · QA',
+		tagline: 'I own agentic loops with evals and harness engineering,',
 		availability: 'Open to work · remote-first since 2006, across US and EU hours',
 		location: 'Chiang Mai, Thailand (UTC+7)',
 	},
@@ -94,7 +94,7 @@ export const en: Translation = {
 	],
 	home: {
 		ledeRest:
-			"I built and led engineering for venture-backed products end-to-end. I've shipped high-availability DevOps and systems that run themselves.",
+			'ship high-availability infrastructure and self-running systems, and lead startup teams hands-on from sketch to paying customers.',
 		watchIntro: '▶ Watch intro',
 		downloadResume: 'Download résumé',
 		email: 'Email',
