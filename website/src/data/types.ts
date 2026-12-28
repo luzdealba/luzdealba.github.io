@@ -46,7 +46,11 @@ export type ProjectId =
 /** Project ids that carry locale copy: every shared project plus the home spotlight card. */
 export type ProjectCopyId = ProjectId | 'anakot-harnix';
 
-export type CertGroupId = 'applied-ai' | 'data-math-cs' | 'econ-finance-management';
+export type CertGroupId =
+	| 'applied-ai'
+	| 'cloud-devops-architecture'
+	| 'data-math-cs'
+	| 'leadership-management';
 export type FeaturedPublicationId = 'recommender-systems' | 'docker-debug' | 'full-text-search';
 export type StatId = 'schools' | 'courses' | 'years' | 'cto';
 export type LanguageId = 'spanish' | 'english' | 'portuguese' | 'bulgarian-serbian' | 'thai';

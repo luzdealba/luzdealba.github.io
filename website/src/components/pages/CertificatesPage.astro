@@ -22,7 +22,7 @@ const certGroups = getCertGroups(locale);
 				<p class="lede">{copy.certificatesPage.lede}</p>
 				<div class="summary">
 					<span><strong>80+</strong> {copy.certificatesPage.statCertificates}</span>
-					<span><strong>3</strong> {copy.certificatesPage.statDomains}</span>
+					<span><strong>{certGroups.length}</strong> {copy.certificatesPage.statDomains}</span>
 					<span><strong>30+</strong> {copy.certificatesPage.statInstitutions}</span>
 				</div>
 				<a class="btn hero-cta" href={CERTIFICATES_DOC_URL} target="_blank" rel="noopener">

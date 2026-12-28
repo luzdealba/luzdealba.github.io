@@ -15,7 +15,7 @@ export const en: Translation = {
 		certificates: {
 			title: 'Certificates & Training, Emiliano Bazaes',
 			description:
-				'Certificates and training by Emiliano Bazaes: 80+ verified courses in AI agents, data, computer science, finance, and management.',
+				'Certificates and training by Emiliano Bazaes: 80+ verified courses in AI agents, cloud architecture, data, computer science, and leadership.',
 		},
 		publications: {
 			title: 'Selected Publications, Emiliano Bazaes',
@@ -272,7 +272,7 @@ export const en: Translation = {
 	certificatesPage: {
 		eyebrow: 'Continuous learning',
 		heading: 'Certificates & Training',
-		lede: '80+ verified courses across AI agent engineering, data and computer science, and the economics of building companies; from Anthropic and OpenAI to Stanford, Caltech, Yale, and Wharton.',
+		lede: '80+ verified courses across AI agents, cloud architecture, data and computer science, and leadership; from Anthropic and OpenAI to Stanford, Caltech, and UC Berkeley.',
 		statCertificates: 'certificates',
 		statDomains: 'domains',
 		statInstitutions: 'institutions',
@@ -282,15 +282,19 @@ export const en: Translation = {
 	certGroups: {
 		'applied-ai': {
 			title: 'Applied AI & Agents',
-			blurb: 'Building, evaluating, and securing agentic systems with frontier providers.',
+			blurb: 'Building, evaluating, and orchestrating agentic systems with frontier providers.',
+		},
+		'cloud-devops-architecture': {
+			title: 'Cloud, DevOps & Architecture',
+			blurb: 'Designing resilient Azure infrastructure, automated delivery, and high-availability systems.',
 		},
 		'data-math-cs': {
 			title: 'Data, Math & Computer Science',
 			blurb: 'Foundations from Rice, Stanford, Caltech, Duke, UC Berkeley, and more.',
 		},
-		'econ-finance-management': {
-			title: 'Economics, Finance & Management',
-			blurb: 'Wharton, Columbia, Yale, Bocconi, Michigan, MIT, and Stanford.',
+		'leadership-management': {
+			title: 'Leadership & Management',
+			blurb: 'Leading startup teams from sketch to paying customers, with decision quality and AI-era engineering leadership.',
 		},
 	},
 	publicationsPage: {

@@ -15,7 +15,7 @@ export const pt: Translation = {
 		certificates: {
 			title: 'Certificados e formação, Emiliano Bazaes',
 			description:
-				'Certificados e formação de Emiliano Bazaes: mais de 80 cursos verificados em agentes de IA, dados, ciência da computação, finanças e gestão.',
+				'Certificados e formação de Emiliano Bazaes: mais de 80 cursos verificados em agentes de IA, arquitetura em nuvem, dados, ciência da computação e liderança.',
 		},
 		publications: {
 			title: 'Publicações selecionadas, Emiliano Bazaes',
@@ -273,7 +273,7 @@ export const pt: Translation = {
 	certificatesPage: {
 		eyebrow: 'Aprendizado contínuo',
 		heading: 'Certificados e formação',
-		lede: 'Mais de 80 cursos verificados em engenharia de agentes de IA, dados e ciência da computação, e na economia de construir empresas; de Anthropic e OpenAI a Stanford, Caltech, Yale e Wharton.',
+		lede: 'Mais de 80 cursos verificados em agentes de IA, arquitetura em nuvem, dados e ciência da computação, e liderança; de Anthropic e OpenAI a Stanford, Caltech e UC Berkeley.',
 		statCertificates: 'certificados',
 		statDomains: 'domínios',
 		statInstitutions: 'instituições',
@@ -283,15 +283,19 @@ export const pt: Translation = {
 	certGroups: {
 		'applied-ai': {
 			title: 'IA aplicada e agentes',
-			blurb: 'Construir, avaliar e proteger sistemas agênticos com fornecedores de fronteira.',
+			blurb: 'Construir, avaliar e orquestrar sistemas agênticos com fornecedores de fronteira.',
+		},
+		'cloud-devops-architecture': {
+			title: 'Cloud, DevOps e arquitetura',
+			blurb: 'Projetar infraestrutura Azure resiliente, entrega automatizada e sistemas de alta disponibilidade.',
 		},
 		'data-math-cs': {
 			title: 'Dados, matemática e ciência da computação',
 			blurb: 'Fundamentos de Rice, Stanford, Caltech, Duke, UC Berkeley e mais.',
 		},
-		'econ-finance-management': {
-			title: 'Economia, finanças e gestão',
-			blurb: 'Wharton, Columbia, Yale, Bocconi, Michigan, MIT e Stanford.',
+		'leadership-management': {
+			title: 'Liderança e gestão',
+			blurb: 'Liderar equipes de startup do esboço a clientes pagantes, com qualidade de decisão e liderança de engenharia na era da IA.',
 		},
 	},
 	publicationsPage: {

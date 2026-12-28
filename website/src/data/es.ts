@@ -15,7 +15,7 @@ export const es: Translation = {
 		certificates: {
 			title: 'Certificados y formación, Emiliano Bazaes',
 			description:
-				'Certificados y formación de Emiliano Bazaes: más de 80 cursos verificados en agentes de IA, datos, informática, finanzas y gestión.',
+				'Certificados y formación de Emiliano Bazaes: más de 80 cursos verificados en agentes de IA, arquitectura cloud, datos, informática y liderazgo.',
 		},
 		publications: {
 			title: 'Publicaciones destacadas, Emiliano Bazaes',
@@ -275,7 +275,7 @@ export const es: Translation = {
 	certificatesPage: {
 		eyebrow: 'Aprendizaje continuo',
 		heading: 'Certificados y formación',
-		lede: 'Más de 80 cursos verificados en ingeniería de agentes de IA, datos e informática, y en la economía de construir empresas; desde Anthropic y OpenAI hasta Stanford, Caltech, Yale y Wharton.',
+		lede: 'Más de 80 cursos verificados en agentes de IA, arquitectura cloud, datos e informática, y liderazgo; desde Anthropic y OpenAI hasta Stanford, Caltech y UC Berkeley.',
 		statCertificates: 'certificados',
 		statDomains: 'dominios',
 		statInstitutions: 'instituciones',
@@ -285,15 +285,19 @@ export const es: Translation = {
 	certGroups: {
 		'applied-ai': {
 			title: 'IA aplicada y agentes',
-			blurb: 'Construir, evaluar y asegurar sistemas agénticos con proveedores de frontera.',
+			blurb: 'Construir, evaluar y orquestar sistemas agénticos con proveedores de frontera.',
+		},
+		'cloud-devops-architecture': {
+			title: 'Cloud, DevOps y arquitectura',
+			blurb: 'Diseñar infraestructura Azure resiliente, entrega automatizada y sistemas de alta disponibilidad.',
 		},
 		'data-math-cs': {
 			title: 'Datos, matemáticas e informática',
 			blurb: 'Fundamentos de Rice, Stanford, Caltech, Duke, UC Berkeley y más.',
 		},
-		'econ-finance-management': {
-			title: 'Economía, finanzas y gestión',
-			blurb: 'Wharton, Columbia, Yale, Bocconi, Michigan, MIT y Stanford.',
+		'leadership-management': {
+			title: 'Liderazgo y gestión',
+			blurb: 'Liderar equipos de startup del boceto a clientes que pagan, con calidad de decisión y liderazgo de ingeniería en la era de la IA.',
 		},
 	},
 	publicationsPage: {

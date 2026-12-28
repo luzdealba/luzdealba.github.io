@@ -792,7 +792,7 @@ export interface CertGroupShared {
 export const certGroups: CertGroupShared[] = [
 	{
 		"id": "applied-ai",
-		"count": "40",
+		"count": "45",
 		"docAnchor": "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.9xndo7jyuyge",
 		"items": [
 			{
@@ -801,19 +801,19 @@ export const certGroups: CertGroupShared[] = [
 				"url": "https://oaiacademy.credential.net/44285fef-e136-4766-8628-e85a531c63b4"
 			},
 			{
-				"name": "Build with AI · OpenAI API",
+				"name": "Architect Production-Grade Multi-Agent AI Solutions in Azure",
+				"provider": "Microsoft Learn",
+				"url": "https://learn.microsoft.com/users/luzdealba/achievements/7jemrexz"
+			},
+			{
+				"name": "Build with AI - OpenAI API",
 				"provider": "OpenAI",
 				"url": "https://oaiacademy.credential.net/e75e79f4-dd60-4fe5-b343-1f637729df30"
 			},
 			{
-				"name": "AI Capabilities and Limitations",
+				"name": "Building Effective Agent-Human Teams",
 				"provider": "Anthropic Academy",
-				"url": "https://verify.skilljar.com/c/opqee59tg4ss"
-			},
-			{
-				"name": "Intro to Subagents",
-				"provider": "Anthropic Academy",
-				"url": "https://verify.skilljar.com/c/pfasztqxqrgq"
+				"url": "https://academy.claude.com/verify/d866460c9e602981ea33968767627d54"
 			},
 			{
 				"name": "Evaluating AI Agents",
@@ -821,39 +821,14 @@ export const certGroups: CertGroupShared[] = [
 				"url": "https://learn.deeplearning.ai/accomplishments/a16e90eb-b395-41c3-b07c-b71ecc99051f"
 			},
 			{
-				"name": "MCP: Build Rich-Context AI Apps",
-				"provider": "Anthropic · DeepLearning.AI",
-				"url": "https://learn.deeplearning.ai/accomplishments/8ef2f7c4-9d4f-4509-907b-ddbc507686df"
-			},
-			{
-				"name": "Model Context Protocol: Advanced Topics",
+				"name": "Intro to Subagents",
 				"provider": "Anthropic Academy",
-				"url": "https://verify.skilljar.com/c/wvkacnsfzbef"
+				"url": "https://verify.skilljar.com/c/pfasztqxqrgq"
 			},
 			{
-				"name": "Building toward Computer Use",
-				"provider": "Anthropic · DeepLearning.AI",
-				"url": "https://learn.deeplearning.ai/accomplishments/0855c184-5738-48ba-8499-72ad890cfa33"
-			},
-			{
-				"name": "Multi-AI Agent Systems",
-				"provider": "CrewAI · DeepLearning.AI",
-				"url": "https://drive.google.com/file/d/1qnQBjKjak5kcdTAPz78MTXKSkvCrl5y9/view"
-			},
-			{
-				"name": "AI Fluency: Framework & Foundations",
-				"provider": "Anthropic Academy",
-				"url": "https://verify.skilljar.com/c/q759i3snuhco"
-			},
-			{
-				"name": "ACP: Agent Communication Protocol",
-				"provider": "IBM Research BeeAI · DeepLearning.AI",
-				"url": "https://learn.deeplearning.ai/accomplishments/f3d14f0a-ef6c-4261-ae41-d0dd7a7e3b53"
-			},
-			{
-				"name": "Building AI Browser Agents",
-				"provider": "AGI Inc. · DeepLearning.AI",
-				"url": "https://learn.deeplearning.ai/accomplishments/638689bb-a6b6-4070-b8bf-b5a94442e044"
+				"name": "Learning from Data",
+				"provider": "California Institute of Technology",
+				"url": "https://verify.edx.org/cert/8a498f4c3dc74aff9cf03498a47c21f0"
 			},
 			{
 				"name": "Machine Learning",
@@ -861,26 +836,77 @@ export const certGroups: CertGroupShared[] = [
 				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHQURsS2RVMDhFZEU/view?resourcekey=0-aMkKB5GeLra8d14nYHBEbg"
 			},
 			{
-				"name": "Learning from Data",
-				"provider": "California Institute of Technology",
-				"url": "https://verify.edx.org/cert/8a498f4c3dc74aff9cf03498a47c21f0"
+				"name": "Model Context Protocol: Advanced Topics",
+				"provider": "Anthropic Academy",
+				"url": "https://verify.skilljar.com/c/wvkacnsfzbef"
+			},
+			{
+				"name": "Practical Multi-AI Agents and Advanced Use Cases",
+				"provider": "CrewAI · DeepLearning.AI",
+				"url": "https://learn.deeplearning.ai/accomplishments/500884f4-13db-4b49-b03a-cee33f757adc"
+			}
+		]
+	},
+	{
+		"id": "cloud-devops-architecture",
+		"count": "12",
+		"docAnchor": "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.73fc4a59vvoy",
+		"items": [
+			{
+				"name": "Automate your Workflow with GitHub Actions",
+				"provider": "Microsoft Learn",
+				"url": "https://learn.microsoft.com/users/luzdealba/achievements/uwtk8j3j"
+			},
+			{
+				"name": "Azure Architect Design Prerequisites",
+				"provider": "Microsoft",
+				"url": "https://learn.microsoft.com/users/luzdealba/achievements/ADM2FXR7"
+			},
+			{
+				"name": "Azure Architecture and Services",
+				"provider": "Microsoft Learn",
+				"url": "https://learn.microsoft.com/users/luzdealba/achievements/a2nwsg87"
+			},
+			{
+				"name": "Azure Management and Governance",
+				"provider": "Microsoft Learn",
+				"url": "https://learn.microsoft.com/users/luzdealba/achievements/8xac9gjw"
+			},
+			{
+				"name": "Design Business Continuity Solutions",
+				"provider": "Microsoft",
+				"url": "https://learn.microsoft.com/users/luzdealba/achievements/wq7cghan"
+			},
+			{
+				"name": "Raft: A Consensus Algorithm for Replicated Logs",
+				"provider": "Stanford University"
 			}
 		]
 	},
 	{
 		"id": "data-math-cs",
-		"count": "50",
+		"count": "35",
 		"docAnchor": "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.32pk68z304mh",
 		"items": [
+			{
+				"name": "Complexity",
+				"provider": "Santa Fe Institute",
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHS0VxV1RUOEpVSVE/view?resourcekey=0-T8gLpRkY_-jrZjrMoHrdxA"
+			},
+			{
+				"name": "Computational Investing, Pt. I",
+				"provider": "Georgia Institute of Technology",
+				"url": "https://coursera.org/verify/LMHEFT47NX"
+			},
 			{
 				"name": "Data Analysis and Statistical Inference",
 				"provider": "Duke University",
 				"url": "https://coursera.org/verify/4PNFN9682C"
 			},
 			{
-				"name": "Statistics: Descriptive, Probability, Inference",
-				"provider": "UC Berkeley",
-				"url": "https://verify.edx.org/cert/f875e4077df64715ba5a5f4309dddeb1"
+				"name": "In-Memory Data Management",
+				"provider": "Hasso-Plattner-Institut",
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHX05za1puMjRkTGM/view?resourcekey=0-zfixrn4IMPMDNSv2w5gaKQ"
 			},
 			{
 				"name": "Interactive Programming in Python",
@@ -888,26 +914,36 @@ export const certGroups: CertGroupShared[] = [
 				"url": "https://coursera.org/verify/P6A3YSGBD9"
 			},
 			{
-				"name": "In-Memory Data Management",
-				"provider": "Hasso-Plattner-Institut",
-				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHX05za1puMjRkTGM/view?usp=sharing&resourcekey=0-zfixrn4IMPMDNSv2w5gaKQ"
-			},
-			{
-				"name": "Linear and Discrete Optimization",
-				"provider": "EPFL",
-				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHSXg4RVJMTnR1dEk/view?usp=sharing&resourcekey=0-vTYhem8Lk9PCB5xcedkkYw"
-			},
-			{
-				"name": "Linear Algebra through CS Applications",
+				"name": "Linear Algebra through Computer Science Applications",
 				"provider": "Brown University",
-				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHRVBYdGU4b1BsaFE/view?usp=sharing&resourcekey=0-5WUeByqN5s-JK1ihAvBESw"
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHRVBYdGU4b1BsaFE/view?resourcekey=0-5WUeByqN5s-JK1ihAvBESw"
+			},
+			{
+				"name": "Modelling and Simulation using MATLAB",
+				"provider": "Hochschule RheinMain",
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHVVgyN296Q0J4SGc/view?resourcekey=0-pxUKX6XjduBtMJ_wDNeWvQ"
+			},
+			{
+				"name": "Parallel Programming Concepts",
+				"provider": "Hasso-Plattner-Institut",
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHd3FwWHRybkRGbUk/view?resourcekey=0-xowmPxa8xpbmqdXQxNtJKg"
+			},
+			{
+				"name": "Pattern Discovery in Data Mining",
+				"provider": "University of Illinois at Urbana-Champaign",
+				"url": "https://coursera.org/verify/GWG6S9FDEC"
+			},
+			{
+				"name": "Software Debugging: Automating the Boring Tasks",
+				"provider": "Udacity",
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHdzhnck1DQU43ZjA/view?resourcekey=0-Dpa7ISJKuqE7gUQ6KzCvdw"
 			}
 		]
 	},
 	{
-		"id": "econ-finance-management",
-		"count": "29",
-		"docAnchor": "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.71zthe4ex9if",
+		"id": "leadership-management",
+		"count": "15",
+		"docAnchor": "https://docs.google.com/document/d/1nSC5hrvoHY8MDT2mLuhidBZYBx6HPgY62gFsivW6JCQ/edit?tab=t.0#heading=h.e2k28ibpb88l",
 		"items": [
 			{
 				"name": "AI Leadership",
@@ -915,45 +951,24 @@ export const certGroups: CertGroupShared[] = [
 				"url": "https://oaiacademy.credential.net/fb54c740-9e27-453c-b807-4125bc195207"
 			},
 			{
-				"name": "Financial Markets",
-				"provider": "Yale University",
-				"url": "https://coursera.org/verify/PSVHFUAWYZ"
+				"name": "Build an Early-Stage Startup",
+				"provider": "Microsoft",
+				"url": "https://learn.microsoft.com/users/luzdealba/achievements/wx5v3ezn"
 			},
 			{
-				"name": "Analyzing Global Trends",
-				"provider": "Wharton School, Penn",
-				"url": "https://coursera.org/verify/ZAE6S6D2M6"
+				"name": "Creative Problem Solving",
+				"provider": "University of Minnesota",
+				"url": "https://coursera.org/verify/3PY2P38WRF"
 			},
 			{
-				"name": "Economics of Money and Banking, Pt. I & Pt. II",
-				"provider": "Barnard College, Columbia",
-				"runs": [
-					{
-						"text": "Economics of Money and Banking, Pt. I",
-						"url": "https://drive.google.com/file/d/0BykIuP0J6kLHWnFrUUxSaDBZdjg/view?usp=sharing&resourcekey=0-6skbo62N8X9YZguLFCG37g"
-					},
-					{
-						"text": " & "
-					},
-					{
-						"text": "Pt. II",
-						"url": "https://drive.google.com/file/d/0BykIuP0J6kLHNEJFQW5jVy0tVVk/view?usp=sharing&resourcekey=0-xydyUTPL7LRPcsF_TrVhjg"
-					}
-				]
+				"name": "Decision Quality",
+				"provider": "Strategic Decisions Group",
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHTmpGMnZob2h3clk/view?resourcekey=0-N2SsqyOTlL-Bd_LQNz4AaQ"
 			},
 			{
-				"name": "Financing and Investing in Infrastructure",
-				"provider": "Università Bocconi",
-				"url": "https://coursera.org/verify/KQ7EYBMPD8"
-			},
-			{
-				"name": "Model Thinking",
-				"provider": "University of Michigan",
-				"url": "https://coursera.org/verify/ZGY37DJPXR"
-			},
-			{
-				"name": "Business and Impact Planning for Social Enterprises",
-				"provider": "MIT"
+				"name": "HIPAA Privacy & Security",
+				"provider": "MedPro Group",
+				"url": "https://medprogroup-psrs.rievent.com/certificate/10315626-Vctmf.pdf"
 			},
 			{
 				"name": "Inspiring Leadership through Emotional Intelligence",
@@ -961,14 +976,18 @@ export const certGroups: CertGroupShared[] = [
 				"url": "https://coursera.org/verify/ZWPYQPCFZ4"
 			},
 			{
-				"name": "The DO School Start-Up Lab",
-				"provider": "The DO School",
-				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHR1h6OEloU04tSWs/view?usp=sharing&resourcekey=0-QRMK-tmUFL0HaE8J-69xTw"
+				"name": "Negotiation and Conflict Resolution",
+				"provider": "Macquarie Business School",
+				"url": "https://drive.google.com/file/d/0BykIuP0J6kLHbkswT0ZxaEZOOEU/view?resourcekey=0-bmOtKTixTm44uVBJm4GZBw"
+			},
+			{
+				"name": "SOC 2 Academy",
+				"provider": "Scytale",
+				"url": "https://academy.scytale.ai/certificates/vgtojom8fw"
 			}
 		]
 	}
 ];
-
 export const stats: { id: StatId; value: string }[] = [
 	{
 		"id": "schools",
