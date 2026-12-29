@@ -53,7 +53,7 @@ export type CertGroupId =
 	| 'leadership-management';
 export type FeaturedPublicationId = 'recommender-systems' | 'docker-debug' | 'full-text-search';
 export type StatId = 'schools' | 'courses' | 'years' | 'cto';
-export type LanguageId = 'spanish' | 'english' | 'portuguese' | 'bulgarian-serbian' | 'thai';
+export type LanguageId = 'spanish' | 'english' | 'bulgarian-serbian' | 'thai';
 export type PracticeId = 'evals' | 'second-family' | 'tests' | 'harnesses';
 export type BeyondId = 'tango' | 'musician' | 'biology' | 'school' | 'documentary';
 export type NoteId = 'bill' | 'deployment' | 'fine-tune' | 'ranking';

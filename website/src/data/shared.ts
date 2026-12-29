@@ -1015,9 +1015,6 @@ export const languages: { id: LanguageId }[] = [
 		"id": "english"
 	},
 	{
-		"id": "portuguese"
-	},
-	{
 		"id": "bulgarian-serbian"
 	},
 	{

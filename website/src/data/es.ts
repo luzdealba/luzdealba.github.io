@@ -66,8 +66,7 @@ export const es: Translation = {
 	},
 	languages: {
 		spanish: { name: 'Español', level: 'nativo' },
-		english: { name: 'Inglés', level: 'profesional completo' },
-		portuguese: { name: 'Portugués', level: 'profesional completo' },
+		english: { name: 'Inglés, Portugués', level: 'profesional completo' },
 		'bulgarian-serbian': { name: 'Búlgaro y serbio', level: 'intermedio' },
 		thai: { name: 'Tailandés', level: 'básico' },
 	},
@@ -373,16 +372,16 @@ export const es: Translation = {
 		},
 		musician: {
 			title: 'Músico',
-			body: 'Grabé un álbum, porque la otra mitad de mi cerebro necesitaba su turno.',
+			body: 'Grabé y publiqué un álbum.',
 			linkLabel: 'luzdealba.bandcamp.com',
 		},
 		biology: {
-			title: 'Raíces en biología',
-			body: 'Estudié biología antes que software, y probablemente por eso pienso en sistemas.',
+			title: 'Raíces en ciencias naturales',
+			body: 'Estudié biología antes que software.',
 		},
 		school: {
-			title: 'Cuatro años de estudio',
-			body: 'Entre una empresa y otra volví a estudiar a mi manera: más de 80 cursos de informática, STEM y economía en Caltech, Brown, Yale y otras instituciones. También fue ahí donde el inglés y el portugués dejaron de ser segundas lenguas.',
+			title: 'Más estudio entre trabajos',
+			body: 'Volví a estudiar a mi manera: más de 80 cursos en distintas áreas en Caltech, Brown, Yale y otras instituciones. Además, me volví fluido en inglés y portugués.',
 			linkLabel: 'la lista completa',
 		},
 		documentary: {

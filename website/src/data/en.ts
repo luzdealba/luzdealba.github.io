@@ -66,8 +66,7 @@ export const en: Translation = {
 	},
 	languages: {
 		spanish: { name: 'Spanish', level: 'native' },
-		english: { name: 'English', level: 'full professional' },
-		portuguese: { name: 'Portuguese', level: 'full professional' },
+		english: { name: 'English, Portuguese', level: 'full professional' },
 		'bulgarian-serbian': { name: 'Bulgarian, Serbian', level: 'intermediate' },
 		thai: { name: 'Thai', level: 'basic' },
 	},
@@ -370,16 +369,16 @@ export const en: Translation = {
 		},
 		musician: {
 			title: 'Musician',
-			body: 'I recorded an album, because the other half of my brain needed a turn.',
+			body: 'I recorded and released an album.',
 			linkLabel: 'luzdealba.bandcamp.com',
 		},
 		biology: {
-			title: 'Biology roots',
-			body: 'I studied biology before software, which is probably why I think in systems.',
+			title: 'Natural sciences roots',
+			body: 'I studied biology before software.',
 		},
 		school: {
-			title: 'Four years of school',
-			body: 'Between companies I went back to studying on my own terms: 80+ courses in computer science, STEM, and economics from Caltech, Brown, Yale, and others. It is also where English and Portuguese stopped being second languages.',
+			title: 'School between works',
+			body: 'I went back to studying on my own terms: 80+ courses accross different fields from Caltech, Brown, Yale, and others. Also, I became fluent in English and Portuguese.',
 			linkLabel: 'the full list',
 		},
 		documentary: {

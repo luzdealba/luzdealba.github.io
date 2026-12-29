@@ -19,7 +19,7 @@ const languages = getLanguages(locale);
 			<p class="where">{copy.profile.location}</p>
 			<p class="langs">
 				{languages.map((l, i) => (
-					<span>{i > 0 && '· '}{l.name} <span class="level">({l.level})</span></span>
+					<span>{i > 0 && ' · '}{l.name} <span class="level">({l.level})</span></span>
 				))}
 			</p>
 		</div>

@@ -4,3 +4,10 @@
   status: done
   repo: luzdealba.github.io
   ref: "#31"
+
+- date: 2026-12-29 16:18
+  task: Tweak Beyond Work sections, footer languages, and school title
+  who: Emi
+  status: done
+  repo: luzdealba.github.io
+  ref: "#32"
